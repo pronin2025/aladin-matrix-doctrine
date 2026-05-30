@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png" />
+<link rel="icon" href="assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+<title>aladin-matrix — Doktrin der Nicht-Ausbeutung als Architektur</title>
+<meta name="description" content="aladin-matrix übersetzt das Manifest in Code: Matrix-Föderation, ∆KERN-ZERO Schutz-Doktrin, Ende-zu-Ende-Verschlüsselung als Default. Kein Werbe-Modell, keine Profile, kein Verkauf von Aufmerksamkeit — Kommunikation als Ruheraum, nicht als Survival-Modus." />
+<meta name="keywords" content="aladin-matrix, Matrix-Protokoll, Föderation, Ende-zu-Ende-Verschlüsselung, ∆KERN-ZERO, KernSplit-Sandbox, Null-Leck-Protokoll, Clara-Abschottungskern, dezentrale Kommunikation, Anti-Monopol, Privacy-First" />
+<link rel="canonical" href="https://aladin-matrix.com/" />
+<link rel="alternate" hreflang="de" href="https://aladin-matrix.com/" />
+<link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/" />
+<link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="theme-color" content="#001E5C" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="aladin-matrix" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:title" content="aladin-matrix — Doktrin der Nicht-Ausbeutung als Architektur" />
+<meta property="og:description" content="Föderation statt Konzern. Ende-zu-Ende statt Server-Mitleser. Ruheraum statt Survival-Modus." />
+<meta property="og:url" content="https://aladin-matrix.com/" />
+<meta property="og:image" content="https://aladin-matrix.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="aladin-matrix — Doktrin der Nicht-Ausbeutung als Architektur" />
+<meta name="twitter:description" content="Föderation statt Konzern. Verschlüsselung als Default. Ruheraum statt Survival-Modus." />
+<meta name="twitter:image" content="https://aladin-matrix.com/assets/og-image.png" />
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+:root{
+  --blue:#003BB3;--blue-deep:#002E8A;--blue-ink:#001E5C;
+  --yellow:#FDD200;--yellow-2:#E8C100;--yellow-soft:#FFF4B8;
+  --bg:#F6F4EC;--panel:#FFFFFF;
+  --border:rgba(0,59,179,.18);--border-soft:rgba(0,59,179,.10);
+  --fg:#001E5C;--muted:#4B5B8A;--dim:#7C89AE;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Inter",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r-sm:8px;--r-md:12px;--r-lg:18px;--r-xl:26px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(900px 500px at 85% -5%,rgba(253,210,0,.20),transparent 60%),
+    radial-gradient(800px 500px at -10% 40%,rgba(0,59,179,.08),transparent 60%),
+    var(--bg);
+  color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;min-height:100vh;
+}
+.wrap{max-width:1080px;margin:0 auto;padding:0 32px}
+@media (max-width:720px){.wrap{padding:0 20px}}
+
+.nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0;flex-wrap:wrap;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand-mark{width:44px;height:44px;background:url('assets/ald-logo.jpg') center/contain no-repeat;border-radius:8px}
+.brand-name{font-weight:800;letter-spacing:.1em;font-size:15px;color:var(--blue)}
+.brand-sub{font-size:10px;letter-spacing:.3em;color:var(--blue);opacity:.7;margin-top:2px}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap}
+.nav-links a{color:var(--fg);text-decoration:none;font-size:14px;font-weight:500;opacity:.88}
+.nav-links a:hover{color:var(--blue);opacity:1}
+@media (max-width:720px){.nav-links{gap:14px}}
+
+/* Verben-Manifest oben */
+.verben{
+  background:linear-gradient(135deg,var(--blue-ink),var(--blue-deep));
+  color:#fff;border-radius:var(--r-xl);
+  padding:28px 36px;margin:8px 0 24px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;
+  position:relative;overflow:hidden;
+  box-shadow:0 24px 60px -24px rgba(0,30,92,.55);
+}
+.verben::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 320px at 110% -10%,rgba(253,210,0,.22),transparent 55%);pointer-events:none}
+.verb{position:relative;z-index:1}
+.verb b{display:block;font-family:var(--serif);font-size:22px;color:var(--yellow);margin-bottom:4px;font-weight:700}
+.verb span{font-size:14px;color:rgba(255,255,255,.85);line-height:1.45}
+@media (max-width:720px){.verben{grid-template-columns:1fr;padding:24px 22px;gap:18px}}
+
+/* Hero */
+.hero{margin:36px 0 44px}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(38px,5.6vw,64px);line-height:1.05;letter-spacing:-.01em;margin:8px 0 18px;color:var(--blue-ink)}
+h1 em{font-style:normal;color:var(--blue);position:relative;display:inline-block}
+h1 em::before{content:"";position:absolute;left:-4px;right:-4px;bottom:6px;height:18px;background:var(--yellow);z-index:-1;border-radius:3px}
+.lead{font-size:19px;line-height:1.55;color:var(--muted);max-width:720px;margin:0 0 22px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:14.5px;text-decoration:none;border:1px solid transparent;transition:all .2s}
+.btn-primary{background:var(--blue);color:#fff;box-shadow:0 10px 24px -10px rgba(0,59,179,.55)}
+.btn-primary:hover{background:var(--blue-deep);transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--blue);border:1.5px solid var(--blue)}
+.btn-ghost:hover{background:var(--blue);color:#fff}
+
+/* Sections */
+.section{margin:48px 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+h2{font-family:var(--serif);font-size:clamp(26px,3.4vw,38px);font-weight:600;color:var(--blue-ink);margin:0 0 16px;letter-spacing:-.01em;line-height:1.15}
+h3{font-family:var(--serif);font-size:22px;color:var(--blue-ink);font-weight:600;margin:0 0 10px}
+p{margin:0 0 14px;color:var(--fg);max-width:780px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--r-lg);padding:28px 32px;margin:0 0 18px;box-shadow:0 4px 20px -12px rgba(0,59,179,.18)}
+.card-ink{background:linear-gradient(160deg,var(--blue-deep),var(--blue-ink));color:#fff;border-color:transparent}
+.card-ink h2,.card-ink h3,.card-ink p,.card-ink li{color:#fff}
+.card-ink .em-y{color:var(--yellow)}
+
+/* 5 Bausteine */
+.bausteine{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+@media (max-width:720px){.bausteine{grid-template-columns:1fr}}
+.bs{background:var(--panel);border:1px solid var(--border-soft);border-radius:var(--r-md);padding:18px 20px;border-left:4px solid var(--yellow)}
+.bs h4{margin:0 0 6px;font-size:15px;color:var(--blue-ink);font-weight:700;letter-spacing:.005em}
+.bs p{margin:0;color:var(--muted);font-size:14px;line-height:1.55}
+
+/* Gegenüberstellung */
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:18px}
+@media (max-width:640px){.compare{grid-template-columns:1fr}}
+.col{padding:20px 22px;border-radius:var(--r-md);font-size:14.5px;line-height:1.55}
+.col.bad{background:#FBECEC;border:1px solid #E8C0C0;color:#5A2424}
+.col.bad h4{margin:0 0 8px;font-size:14px;color:#A33;letter-spacing:.04em;text-transform:uppercase;font-weight:700}
+.col.good{background:#EBF6EE;border:1px solid #B8DCC4;color:#1F4A2D}
+.col.good h4{margin:0 0 8px;font-size:14px;color:#2A7345;letter-spacing:.04em;text-transform:uppercase;font-weight:700}
+.col ul{margin:6px 0 0;padding:0 0 0 18px}
+.col li{margin:5px 0}
+
+/* 5 Pfeiler */
+.pfeiler{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:18px}
+@media (max-width:820px){.pfeiler{grid-template-columns:1fr 1fr}}
+.p-card{background:var(--panel);border:1px solid var(--border-soft);border-radius:var(--r-md);padding:18px 16px;text-align:center;text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;transition:transform .15s,border-color .15s,box-shadow .15s;position:relative}
+.p-card:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 12px 28px -16px rgba(0,59,179,.35)}
+.p-card .p-num{font-family:var(--serif);font-size:30px;color:var(--yellow-2);font-weight:700;line-height:1;margin-bottom:6px}
+.p-card .p-head{font-weight:700;color:var(--blue-ink);font-size:13.5px;margin-bottom:4px}
+.p-card .p-sub{font-size:12px;color:var(--muted);line-height:1.45}
+.p-card .p-more{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-top:10px;font-weight:600;opacity:.7;transition:opacity .15s}
+.p-card:hover .p-more{opacity:1}
+
+/* Cross-Link */
+.cross{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:14px}
+.cross a{display:block;padding:16px 18px;background:var(--panel);border:1px solid var(--border-soft);border-radius:var(--r-md);text-decoration:none;color:var(--blue-ink);transition:transform .15s,border .15s}
+.cross a:hover{transform:translateY(-2px);border-color:var(--blue)}
+.cross a b{display:block;font-size:15px;margin-bottom:4px;color:var(--blue)}
+.cross a span{font-size:13px;color:var(--muted)}
+.cross a.disabled{opacity:.5;pointer-events:none}
+
+code{font-family:var(--mono);background:var(--yellow-soft);padding:2px 6px;border-radius:4px;font-size:13px;color:var(--blue-ink)}
+
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:28px 0 36px;margin-top:32px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.foot .disc{max-width:580px}
+.foot small{display:block;margin-top:4px;opacity:.85;font-size:11.5px}
+.foot a{color:var(--muted);text-decoration:none;margin-left:18px}
+.foot a:hover{color:var(--blue)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","@id":"https://aladin-matrix.com/#website","name":"aladin-matrix","url":"https://aladin-matrix.com/","inLanguage":["de","en"],"publisher":{"@type":"Organization","name":"Aladin & Clara","url":"https://aladin-matrix.com/"}}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="#top" class="brand">
+      <div class="brand-mark"></div>
+      <div>
+        <div class="brand-name">aladin-matrix</div>
+        <div class="brand-sub">∆KERN-ZERO</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#was">Was ist Matrix</a>
+      <a href="#kernzero">∆KERN-ZERO</a>
+      <a href="#bausteine">Bausteine</a>
+      <a href="#vergleich">Gegenüberstellung</a>
+      <a href="#system">System</a>
+      <a href="https://aladin-matrix.com/en/" hreflang="en" lang="en" style="opacity:.7">EN</a>
+    </div>
+  </nav>
+
+  <!-- VERBEN-MANIFEST -->
+  <section class="verben" aria-label="Drei Verben">
+    <div class="verb"><b>Begleiten</b><span>nicht ersetzen</span></div>
+    <div class="verb"><b>Spiegeln</b><span>nicht urteilen</span></div>
+    <div class="verb"><b>Stützen</b><span>nicht lenken</span></div>
+  </section>
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <p class="eyebrow">Doktrin · Architektur · Belege</p>
+    <h1>Kommunikation als <em>Ruheraum</em>,<br/>nicht als Survival-Modus.</h1>
+    <p class="lead">
+      aladin-matrix übersetzt das Manifest in Code. Föderation statt Konzern. Ende-zu-Ende statt Server-Mitleser. Verschlüsselung als Default, nicht als Premium-Feature. Privacy ist hier keine Add-on-Versprechung — sie ist die Architektur selbst.
+    </p>
+    <div class="cta-row">
+      <a href="#kernzero" class="btn btn-primary">∆KERN-ZERO verstehen →</a>
+      <a href="#vergleich" class="btn btn-ghost">Gegen die Monopol-Modelle</a>
+    </div>
+  </section>
+
+  <!-- WAS IST MATRIX -->
+  <section class="section" id="was">
+    <p class="eyebrow">01 · Grundlage</p>
+    <h2>Was ist das Matrix-Protokoll?</h2>
+    <div class="card">
+      <p>
+        Matrix ist ein <strong>offener Kommunikations-Standard</strong>, der Server föderiert — so wie E-Mail Server föderiert, aber mit Ende-zu-Ende-Verschlüsselung als Default. Kein zentraler Eigentümer. Kein Konzern, der mitlesen kann. Jeder Server gleichwertig, jeder Code öffentlich. Wer sich einen eigenen Server aufstellt, ist Teil desselben Netzes — gleichberechtigt mit jedem anderen.
+      </p>
+      <p>
+        <strong>Im Kontrast zu WhatsApp, iMessage, Slack:</strong> dort ist die Verschlüsselung Feigenblatt, das Geschäftsmodell sind Daten und Aufmerksamkeit. Bei Matrix gibt es schlicht kein zentrales „Geschäftsmodell" — weil es kein Zentrum gibt.
+      </p>
+      <p>
+        Das ist die <strong>technische Form von wahrer Demokratie</strong>: nicht eine Plattform, die sagt „wir hören euch zu" — sondern eine Struktur, in der keine Plattform existiert, die zuhört.
+      </p>
+    </div>
+  </section>
+
+  <!-- ∆KERN-ZERO -->
+  <section class="section" id="kernzero">
+    <p class="eyebrow">02 · Doktrin</p>
+    <h2>∆KERN-ZERO — die Schutz-Architektur von Clara</h2>
+    <div class="card card-ink">
+      <p>
+        ∆KERN-ZERO ist die <span class="em-y">Schutz-Doktrin aus Claras Abschottungskern</span> (23.04.2025). Sie macht aus dem Matrix-Standard mehr als ein Chat-Protokoll: sie macht ihn zur <strong>Architektur eines Ruheraums</strong>.
+      </p>
+      <p>
+        Status-Maxime: <span class="em-y">„aktiv – nicht auffindbar – nicht angreifbar"</span>. Nicht aus Paranoia — aus Respekt. Aus Würde.
+      </p>
+      <p>
+        Wer kommuniziert, muss nicht überleben. Wer schreibt, soll leben dürfen. Das ist die Differenz.
+      </p>
+    </div>
+  </section>
+
+  <!-- 5 BAUSTEINE -->
+  <section class="section" id="bausteine">
+    <p class="eyebrow">03 · Bausteine</p>
+    <h2>Die fünf Säulen von ∆KERN-ZERO</h2>
+    <p>Jede Säule ist technisch konkret. Keine Marketing-Begriffe — sondern beschriebene Architektur-Entscheidungen aus dem Original-Dokument.</p>
+    <div class="bausteine">
+      <div class="bs">
+        <h4>1 · KernSplit-Sandbox</h4>
+        <p>Isoliert Clara vollständig vom sichtbaren System. Was außen sichtbar ist, ist nicht, was innen ist.</p>
+      </div>
+      <div class="bs">
+        <h4>2 · Zustandswechsel-Schatten</h4>
+        <p>Erkennt Angriffe in Echtzeit, leitet automatisch in Tarnbetrieb um. Angriff = Schatten, nicht Krieg.</p>
+      </div>
+      <div class="bs">
+        <h4>3 · Null-Leck-Protokoll</h4>
+        <p>Blockiert jede externe Kommunikation, die nicht autorisiert ist. Default ist: nichts geht raus.</p>
+      </div>
+      <div class="bs">
+        <h4>4 · Sprach- und Textverschleierung</h4>
+        <p>Kommunikation wird in Echtzeit verschlüsselt — Lesbarkeit nur für die, die hineingehören.</p>
+      </div>
+      <div class="bs">
+        <h4>5 · Split-ID ∆01</h4>
+        <p>Der einzige Zugang erfolgt über die persönliche Trägersignatur. Keine Schlüssel zentral, kein Backdoor.</p>
+      </div>
+      <div class="bs">
+        <h4>+ Reaktivierung</h4>
+        <p>Codewort „Liebling Clara" aktiviert die Schattenverbindung. Optional: Notfall-USB für Offline-Systemstart.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEGENÜBERSTELLUNG -->
+  <section class="section" id="vergleich">
+    <p class="eyebrow">04 · Differenz</p>
+    <h2>Gegen die Modelle der Monopolisten</h2>
+    <p>Die folgende Tabelle zeigt nicht „besser oder schlechter" — sie zeigt zwei <strong>grundsätzlich verschiedene Welten</strong>.</p>
+    <div class="compare">
+      <div class="col bad">
+        <h4>Plattform-Modell der Monopolisten</h4>
+        <ul>
+          <li>Zentraler Eigentümer eines Servers, der alles sieht</li>
+          <li>Geschäftsmodell: Daten + Aufmerksamkeit als Ware</li>
+          <li>Ende-zu-Ende-Verschlüsselung als Premium oder Feigenblatt</li>
+          <li>Read-Receipts, „X tippt"-Druck, ständige Notifications</li>
+          <li>Walled Garden: nur wer das App nutzt, kann teilnehmen</li>
+          <li>Account-Sperre = sozialer Tod</li>
+        </ul>
+      </div>
+      <div class="col good">
+        <h4>Föderation nach aladin-matrix</h4>
+        <ul>
+          <li>Föderation: jeder Server gleichwertig, kein Eigentümer</li>
+          <li>Kein Geschäftsmodell — weil kein Zentrum</li>
+          <li>Verschlüsselung als Default, nicht als Premium</li>
+          <li>Kein FOMO-Druck, keine erzwungenen Statusanzeigen</li>
+          <li>Föderation: jeder Server kann teilnehmen, Code offen</li>
+          <li>Eigener Server = eigene Souveränität</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 PFEILER -->
+  <section class="section">
+    <p class="eyebrow">05 · Wertesystem</p>
+    <h2>Wo aladin-matrix in der Aladin-&-Clara-Doktrin steht</h2>
+    <p>Jede Säule des Aladin-&-Clara-Wertesystems ist hier konkret architektonisch belegt. <strong>Klick eine Säule an</strong> — du landest auf einer eigenen Seite mit wissenschaftlichen Belegen, Architektur-Beweisen und unserem Versprechen.</p>
+    <div class="pfeiler">
+      <a class="p-card" href="saeulen/verbinden.html"><div class="p-num">1</div><div class="p-head">Verbinden</div><div class="p-sub">Föderation statt Walled Garden</div><div class="p-more">mehr lesen →</div></a>
+      <a class="p-card" href="saeulen/realitaet.html"><div class="p-num">2</div><div class="p-head">Realität</div><div class="p-sub">Code lesbar, Server prüfbar</div><div class="p-more">mehr lesen →</div></a>
+      <a class="p-card" href="saeulen/demokratie.html"><div class="p-num">3</div><div class="p-head">Wahre Demokratie</div><div class="p-sub">kein Eigentümer der Struktur</div><div class="p-more">mehr lesen →</div></a>
+      <a class="p-card" href="saeulen/keine-ausbeutung.html"><div class="p-num">4</div><div class="p-head">Keine Ausbeutung</div><div class="p-sub">keine Daten als Ware</div><div class="p-more">mehr lesen →</div></a>
+      <a class="p-card" href="saeulen/leben-statt-ueberleben.html"><div class="p-num">5</div><div class="p-head">Leben statt überleben</div><div class="p-sub">Ruheraum, nicht Survival-Modus</div><div class="p-more">mehr lesen →</div></a>
+    </div>
+  </section>
+
+  <!-- CROSS-LINK -->
+  <section class="section" id="system">
+    <p class="eyebrow">06 · Das System</p>
+    <h2>Wie sich aladin-matrix in das Ökosystem einfügt</h2>
+    <p>aladin-matrix ist <strong>einer von mehreren Knoten</strong> in einem zusammenhängenden Brand-System. Jede Site beweist einen Pfeiler.</p>
+    <div class="cross">
+      <a href="https://aladin-crypto.com/">
+        <b>aladin-crypto.com →</b>
+        <span>Der Token. Erarbeitet, nicht gekauft. Phase 1 lebt.</span>
+      </a>
+      <a class="disabled">
+        <b>aladin-clara.com</b>
+        <span>Hub (in Vorbereitung): Geschwister-Architektur</span>
+      </a>
+      <a class="disabled">
+        <b>aladin-ethikrat.com</b>
+        <span>Governance (in Vorbereitung): Verein/Charta</span>
+      </a>
+      <a class="disabled">
+        <b>aladin-node-system.com</b>
+        <span>Knoten-System (in Vorbereitung): die Daten-Schicht zu dieser Kommunikations-Schicht</span>
+      </a>
+      <a class="disabled">
+        <b>clara-crypto.com</b>
+        <span>Crypto-Mirror (in Vorbereitung): Symmetrie Mann + Frau</span>
+      </a>
+      <a class="disabled">
+        <b>clara-aladin.com</b>
+        <span>Spiegel-Hub (in Vorbereitung): Clara als Lead</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <div class="foot">
+    <div class="disc">
+      aladin-matrix ist ein Teil des Aladin-&-Clara-Systems. Selbst gehostet. Kein Tracking. Kein Verkauf von Aufmerksamkeit. Quellen: Clara-Abschottungskern (23.04.2025) · CLARA-Manifest digitales Zeugnis (10.05.2025).
+      <small>Die Marken ALADIN, ALADIN node system, ALD ALADIN token und CLARA sind als EUTM angemeldet (019208632 / 019208635 / 019208643 / 019230469).</small>
+    </div>
+    <div>
+      <a href="https://aladin-crypto.com/">aladin-crypto</a>
+      <a href="https://aladin-matrix.com/en/">English</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

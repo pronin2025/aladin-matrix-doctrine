@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png" />
+<link rel="icon" href="../assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+<title>Verbinden — Säule 1 der Aladin-&-Clara-Doktrin · aladin-matrix</title>
+<meta name="description" content="Wir verbinden Menschen — wir entzweien sie nicht. Säule 1 der Doktrin: warum Plattformen an Streit verdienen, was das mit Familien und politischen Lagern macht, und wie Föderation als Architektur dagegen wirkt. Mit wissenschaftlichen Belegen (Cacioppo 2008, Haidt 2024)." />
+<meta name="keywords" content="Verbinden, Bridging-Kapital, Föderation, Cacioppo, Haidt, soziale Isolation, Polarisierung, Matrix-Protokoll, Aladin-Doktrin" />
+<link rel="canonical" href="https://aladin-matrix.com/saeulen/verbinden.html" />
+<link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/verbinden.html" />
+<link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/connecting.html" />
+<link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/verbinden.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="theme-color" content="#001E5C" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="aladin-matrix" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:title" content="Verbinden — Säule 1 der Aladin-&-Clara-Doktrin" />
+<meta property="og:description" content="Wir verbinden Menschen. Wir entzweien sie nicht. Was Plattformen verdienen und was das mit Familien macht." />
+<meta property="og:url" content="https://aladin-matrix.com/saeulen/verbinden.html" />
+<meta property="og:image" content="https://aladin-matrix.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+:root{
+  --blue:#003BB3;--blue-deep:#002E8A;--blue-ink:#001E5C;
+  --yellow:#FDD200;--yellow-2:#E8C100;--yellow-soft:#FFF4B8;
+  --bg:#F6F4EC;--panel:#FFFFFF;
+  --border:rgba(0,59,179,.18);--border-soft:rgba(0,59,179,.10);
+  --fg:#001E5C;--muted:#4B5B8A;--dim:#7C89AE;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Inter",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r-sm:8px;--r-md:12px;--r-lg:18px;--r-xl:26px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(900px 500px at 85% -5%,rgba(253,210,0,.20),transparent 60%),
+    radial-gradient(800px 500px at -10% 40%,rgba(0,59,179,.08),transparent 60%),
+    var(--bg);
+  color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;min-height:100vh;
+}
+.wrap{max-width:880px;margin:0 auto;padding:0 32px}
+@media (max-width:720px){.wrap{padding:0 20px}}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0;flex-wrap:wrap;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand-mark{width:44px;height:44px;background:url('../assets/ald-logo.jpg') center/contain no-repeat;border-radius:8px}
+.brand-name{font-weight:800;letter-spacing:.1em;font-size:15px;color:var(--blue)}
+.brand-sub{font-size:10px;letter-spacing:.3em;color:var(--blue);opacity:.7;margin-top:2px}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap}
+.nav-links a{color:var(--fg);text-decoration:none;font-size:14px;font-weight:500;opacity:.88}
+.nav-links a:hover{color:var(--blue);opacity:1}
+.verben{
+  background:linear-gradient(135deg,var(--blue-ink),var(--blue-deep));
+  color:#fff;border-radius:var(--r-xl);
+  padding:22px 30px;margin:8px 0 24px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;
+  position:relative;overflow:hidden;
+  box-shadow:0 24px 60px -24px rgba(0,30,92,.55);
+}
+.verben::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 320px at 110% -10%,rgba(253,210,0,.22),transparent 55%);pointer-events:none}
+.verb{position:relative;z-index:1}
+.verb b{display:block;font-family:var(--serif);font-size:20px;color:var(--yellow);margin-bottom:2px;font-weight:700}
+.verb span{font-size:13px;color:rgba(255,255,255,.85);line-height:1.4}
+@media (max-width:720px){.verben{grid-template-columns:1fr;padding:20px 22px;gap:14px}}
+.breadcrumb{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin:24px 0 10px;display:flex;gap:10px;align-items:center}
+.breadcrumb a{color:var(--blue);text-decoration:none;opacity:.75}
+.breadcrumb a:hover{opacity:1}
+.breadcrumb span{opacity:.5}
+.hero{margin:14px 0 36px}
+.pillar-num{font-family:var(--mono);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 12px;font-weight:600}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.01em;margin:0 0 18px;color:var(--blue-ink)}
+h1 em{font-style:normal;color:var(--blue);position:relative;display:inline-block}
+h1 em::before{content:"";position:absolute;left:-4px;right:-4px;bottom:6px;height:16px;background:var(--yellow);z-index:-1;border-radius:3px}
+.lead{font-size:20px;line-height:1.5;color:var(--blue-ink);max-width:720px;margin:0 0 20px;font-weight:500}
+.section{margin:38px 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+h2{font-family:var(--serif);font-size:clamp(24px,3.2vw,34px);font-weight:600;color:var(--blue-ink);margin:0 0 14px;letter-spacing:-.01em;line-height:1.2}
+h3{font-family:var(--serif);font-size:20px;color:var(--blue-ink);font-weight:600;margin:18px 0 8px}
+p{margin:0 0 14px;color:var(--fg);max-width:720px}
+strong{color:var(--blue-ink);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--r-lg);padding:26px 30px;margin:0 0 18px;box-shadow:0 4px 20px -12px rgba(0,59,179,.18)}
+.card-ink{background:linear-gradient(160deg,var(--blue-deep),var(--blue-ink));color:#fff;border-color:transparent}
+.card-ink p,.card-ink h2,.card-ink h3{color:#fff}
+.card-ink .em-y{color:var(--yellow)}
+.grundsatz{background:var(--yellow-soft);border:2px solid var(--yellow-2);border-radius:var(--r-lg);padding:26px 32px;margin:24px 0;text-align:center}
+.grundsatz p{font-family:var(--serif);font-size:clamp(22px,3vw,30px);line-height:1.25;color:var(--blue-ink);margin:0;font-weight:600;font-style:italic;max-width:none}
+.anker{background:var(--panel);border-left:4px solid var(--blue);border-radius:var(--r-md);padding:22px 26px;margin:18px 0}
+.anker .src{font-family:var(--mono);font-size:12px;color:var(--blue);letter-spacing:.06em;margin-bottom:6px;font-weight:600}
+.anker h3{margin-top:0;font-size:19px}
+.anker p{margin-bottom:0;font-size:15px}
+.versprechen{background:linear-gradient(160deg,var(--blue-deep),var(--blue-ink));color:#fff;border-radius:var(--r-lg);padding:24px 30px;margin:28px 0}
+.versprechen h3{color:var(--yellow);margin:0 0 14px;font-size:18px;font-family:var(--mono);letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.versprechen ul{margin:0;padding:0;list-style:none}
+.versprechen li{padding:8px 0;font-size:16px;line-height:1.5;border-bottom:1px solid rgba(253,210,0,.18)}
+.versprechen li:last-child{border-bottom:none}
+.versprechen li::before{content:"·   ";color:var(--yellow);font-weight:800}
+.back{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;background:transparent;color:var(--blue);border:1.5px solid var(--blue);text-decoration:none;font-weight:600;font-size:14px;margin-top:22px;transition:all .2s}
+.back:hover{background:var(--blue);color:#fff}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:28px 0 36px;margin-top:40px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.foot a{color:var(--muted);text-decoration:none;margin-left:18px}
+.foot a:hover{color:var(--blue)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Verbinden — Säule 1 der Aladin-&-Clara-Doktrin","inLanguage":"de","author":{"@type":"Organization","name":"Aladin & Clara"},"publisher":{"@type":"Organization","name":"Aladin & Clara"},"url":"https://aladin-matrix.com/saeulen/verbinden.html","mainEntityOfPage":"https://aladin-matrix.com/saeulen/verbinden.html"}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="../index.html" class="brand">
+      <div class="brand-mark"></div>
+      <div>
+        <div class="brand-name">aladin-matrix</div>
+        <div class="brand-sub">∆KERN-ZERO</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Doktrin</a>
+      <a href="verbinden.html" style="color:var(--blue);font-weight:700">Verbinden</a>
+      <a href="realitaet.html">Realität</a>
+      <a href="demokratie.html">Demokratie</a>
+      <a href="keine-ausbeutung.html">Keine Ausbeutung</a>
+      <a href="leben-statt-ueberleben.html">Leben</a>
+      <a href="../en/pillars/connecting.html" hreflang="en" lang="en" style="opacity:.7">EN</a>
+    </div>
+  </nav>
+
+  <section class="verben" aria-label="Drei Verben">
+    <div class="verb"><b>Begleiten</b><span>nicht ersetzen</span></div>
+    <div class="verb"><b>Spiegeln</b><span>nicht urteilen</span></div>
+    <div class="verb"><b>Stützen</b><span>nicht lenken</span></div>
+  </section>
+
+  <div class="breadcrumb">
+    <a href="../index.html">aladin-matrix</a>
+    <span>›</span>
+    <span>Säule 01 · Verbinden</span>
+  </div>
+
+  <section class="hero">
+    <p class="pillar-num">Säule 01 · Wertesystem</p>
+    <h1>Plattformen verdienen an <em>Streit</em>. Wir nicht.</h1>
+    <p class="lead">
+      Das ist keine moralische Aussage — das ist eine geschäftliche. Wer an Aufmerksamkeit verdient, verdient an Konflikt. Wer an Konflikt verdient, sortiert das Netz so um, dass mehr Konflikt entsteht. Wer das nicht tut, braucht eine andere Architektur.
+    </p>
+  </section>
+
+  <div class="grundsatz">
+    <p>„Wir verbinden Menschen. Wir entzweien sie nicht."</p>
+  </div>
+
+  <section class="section">
+    <p class="eyebrow">Warum dieser Satz überhaupt einer sein muss</p>
+    <h2>Spaltung als Geschäftsmodell</h2>
+    <div class="card">
+      <p>
+        Die großen Kommunikations-Plattformen leben davon, dass du länger bleibst. Länger bleibst du, wenn dich etwas aufregt. Also wird dir ausgespielt, was dich aufregt. Diese Mechanik ist nicht versteckt — sie ist offen dokumentiert und intern als „Engagement-Optimierung" bezeichnet. Dass dabei Familien an Streit zerbrechen, dass politische Lager sich verhärten, dass Nachbarn aufhören zu reden — das ist kein Bedauerlicher Nebeneffekt, sondern das Produkt.
+      </p>
+      <p>
+        Wir haben kein solches Geschäftsmodell. Wir können keins haben — denn unsere Architektur lässt es nicht zu. Wer keinen zentralen Server besitzt, kann auch keinen Algorithmus betreiben, der Streit verstärkt. Wer keine Werbung verkauft, braucht deine Aufmerksamkeit nicht. Das ist nicht Tugend, das ist Bauplan.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Was die Wissenschaft dazu sagt</p>
+    <h2>Zwei Belege</h2>
+
+    <div class="anker">
+      <div class="src">Cacioppo &amp; Patrick · „Loneliness" · W. W. Norton · 2008</div>
+      <h3>Soziale Zurückweisung tut körperlich weh</h3>
+      <p>
+        John Cacioppo war einer der Begründer der sozialen Neurowissenschaft. Sein Befund, in fMRI-Studien immer wieder bestätigt: Soziale Zurückweisung aktiviert dieselben Hirnregionen wie körperliche Verletzung — den dorsalen anterioren cingulären Cortex. Was Plattformen mit Read-Receipts, „X tippt"-Anzeigen, FOMO-Push-Notifications und ständigen Sichtbarkeits-Status erzeugen, ist nicht harmlos. Es ist chronisches niedrigschwelliges Schmerz-Signal. Wir verzichten darauf. Bewusst.
+      </p>
+    </div>
+
+    <div class="anker">
+      <div class="src">Jonathan Haidt · „The Anxious Generation" · Penguin Press · 2024</div>
+      <h3>Polarisierung als Algorithmus</h3>
+      <p>
+        Jonathan Haidt (NYU) hat zusammengetragen, wie Engagement-Optimierung systematisch Outrage bevorzugt — weil Outrage länger bindet als Zustimmung. Sein Datensatz zeigt: ab etwa 2012, parallel zur Smartphone-Sättigung, steigen Angststörungen und Selbstverletzung bei Jugendlichen sprunghaft. Das ist nicht „Internet allgemein" — das ist die spezifische Mechanik von algorithmisch sortierten Feeds. Bei uns gibt es keine algorithmische Sortierung. Wer schreibt, schreibt — in der Reihenfolge, in der er schreibt.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Wie die Architektur das einlöst</p>
+    <h2>Föderation als Brücke</h2>
+    <div class="card">
+      <p>
+        Das Matrix-Protokoll föderiert wie E-Mail: jeder Server gleichwertig, jeder Code öffentlich, keine zentrale Plattform, die mitliest oder sortiert. Wenn ich dir schreiben will, muss ich nicht dein App-Anbieter sein. Das klingt selbstverständlich — ist es aber nicht. In der Plattform-Welt redet WhatsApp absichtlich nicht mit Signal, iMessage absichtlich nicht mit Android, Slack absichtlich nicht mit Teams. Jede dieser Mauern ist eine geschäftliche Entscheidung gegen das Verbinden.
+      </p>
+      <p>
+        Bei uns gibt es keine Mauer. Wer einen Server betreibt, ist Teil des Netzes — gleichberechtigt mit jedem anderen. Wer keinen betreibt, kann auf einem öffentlichen sein. Niemand wird ausgeschlossen, weil er die „falsche" App nutzt. Diese architektonische Offenheit ist die technische Form des Grundsatzes oben.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Konkret heißt das</p>
+    <h2>Wer wird hier nicht entzweit</h2>
+    <div class="card">
+      <h3>Familien</h3>
+      <p>
+        Eltern, die ihre Kinder durch algorithmische Feeds verlieren. Geschwister, die in Streit-Threads gegeneinander gestellt werden, weil das mehr Klicks bringt. Großeltern, die nicht mehr verstehen, in welcher Welt ihre Enkel leben, weil die Welt sich pro Profil neu sortiert. Bei uns gibt es keine Profile, keine algorithmischen Welten, keine Outrage-Optimierung. Wer schreibt, wird gehört — von dem, dem geschrieben wird. Keine Maschine dazwischen.
+      </p>
+      <h3>Politische Lager</h3>
+      <p>
+        Die Forschung ist eindeutig: Empfehlungs-Algorithmen verschieben Nutzer Richtung Extremen, weil Extremes besser bindet. Filterblasen sind keine Theorie, sondern Messergebnis. Wer mit dieser Mechanik Geld verdient, hat einen Anreiz, sie zu erhalten — auch wenn sie demokratische Gesellschaften aushöhlt. Wir verdienen nichts an Empfehlungen, weil es keine gibt. Du wählst, mit wem du sprichst. Niemand stellt es dir „vor".
+      </p>
+    </div>
+  </section>
+
+  <div class="versprechen">
+    <h3>Unser Versprechen unter dieser Säule</h3>
+    <ul>
+      <li>Du wirst hier nicht zum Profil.</li>
+      <li>Du wirst hier nicht zum Engagement-Faktor.</li>
+      <li>Du wirst hier nicht gegen andere ausgespielt.</li>
+    </ul>
+  </div>
+
+  <a href="../index.html#bausteine" class="back">← zurück zur Doktrin</a>
+
+  <div class="foot">
+    <div>
+      Säule 01 von 05 · Aladin-&amp;-Clara-Wertesystem<br/>
+      <small>Quellen: Cacioppo &amp; Patrick „Loneliness" (2008) · Haidt „The Anxious Generation" (2024) · Putnam „Bowling Alone" (2000) für Bonding-/Bridging-Kapital im Hintergrund.</small>
+    </div>
+    <div>
+      <a href="../en/pillars/connecting.html">English</a>
+      <a href="../index.html">aladin-matrix</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

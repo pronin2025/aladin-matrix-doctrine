@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png" />
+<link rel="icon" href="../assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+<title>Wahre Demokratie — Säule 3 der Aladin-&-Clara-Doktrin · aladin-matrix</title>
+<meta name="description" content="Demokratie ist nicht die Wahl von Politikern. Demokratie ist die Entscheidung der Sache. Säule 3 der Doktrin: direkte Abstimmung statt Delegation — von der Schweiz seit 1848 bis zu Liquid Democracy. Mit Beleg vote.php und Ausblick aladin-ethikrat." />
+<meta name="keywords" content="Wahre Demokratie, direkte Demokratie, Volksabstimmung, Liquid Democracy, Hannah Arendt, Habermas, Schweizer Modell, vote.php, aladin-ethikrat" />
+<link rel="canonical" href="https://aladin-matrix.com/saeulen/demokratie.html" />
+<link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/demokratie.html" />
+<link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/democracy.html" />
+<link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/demokratie.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="theme-color" content="#001E5C" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="aladin-matrix" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:title" content="Wahre Demokratie — Säule 3 der Aladin-&-Clara-Doktrin" />
+<meta property="og:description" content="Demokratie ist nicht die Wahl von Politikern. Sie ist die Entscheidung der Sache. Vom Volk aus." />
+<meta property="og:url" content="https://aladin-matrix.com/saeulen/demokratie.html" />
+<meta property="og:image" content="https://aladin-matrix.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+:root{
+  --blue:#003BB3;--blue-deep:#002E8A;--blue-ink:#001E5C;
+  --yellow:#FDD200;--yellow-2:#E8C100;--yellow-soft:#FFF4B8;
+  --bg:#F6F4EC;--panel:#FFFFFF;
+  --border:rgba(0,59,179,.18);--border-soft:rgba(0,59,179,.10);
+  --fg:#001E5C;--muted:#4B5B8A;--dim:#7C89AE;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Inter",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r-sm:8px;--r-md:12px;--r-lg:18px;--r-xl:26px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(900px 500px at 85% -5%,rgba(253,210,0,.20),transparent 60%),
+    radial-gradient(800px 500px at -10% 40%,rgba(0,59,179,.08),transparent 60%),
+    var(--bg);
+  color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;min-height:100vh;
+}
+.wrap{max-width:880px;margin:0 auto;padding:0 32px}
+@media (max-width:720px){.wrap{padding:0 20px}}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0;flex-wrap:wrap;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand-mark{width:44px;height:44px;background:url('../assets/ald-logo.jpg') center/contain no-repeat;border-radius:8px}
+.brand-name{font-weight:800;letter-spacing:.1em;font-size:15px;color:var(--blue)}
+.brand-sub{font-size:10px;letter-spacing:.3em;color:var(--blue);opacity:.7;margin-top:2px}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap}
+.nav-links a{color:var(--fg);text-decoration:none;font-size:14px;font-weight:500;opacity:.88}
+.nav-links a:hover{color:var(--blue);opacity:1}
+.verben{
+  background:linear-gradient(135deg,var(--blue-ink),var(--blue-deep));
+  color:#fff;border-radius:var(--r-xl);
+  padding:22px 30px;margin:8px 0 24px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;
+  position:relative;overflow:hidden;
+  box-shadow:0 24px 60px -24px rgba(0,30,92,.55);
+}
+.verben::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 320px at 110% -10%,rgba(253,210,0,.22),transparent 55%);pointer-events:none}
+.verb{position:relative;z-index:1}
+.verb b{display:block;font-family:var(--serif);font-size:20px;color:var(--yellow);margin-bottom:2px;font-weight:700}
+.verb span{font-size:13px;color:rgba(255,255,255,.85);line-height:1.4}
+@media (max-width:720px){.verben{grid-template-columns:1fr;padding:20px 22px;gap:14px}}
+.breadcrumb{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin:24px 0 10px;display:flex;gap:10px;align-items:center}
+.breadcrumb a{color:var(--blue);text-decoration:none;opacity:.75}
+.breadcrumb a:hover{opacity:1}
+.breadcrumb span{opacity:.5}
+.hero{margin:14px 0 36px}
+.pillar-num{font-family:var(--mono);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 12px;font-weight:600}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.01em;margin:0 0 18px;color:var(--blue-ink)}
+h1 em{font-style:normal;color:var(--blue);position:relative;display:inline-block}
+h1 em::before{content:"";position:absolute;left:-4px;right:-4px;bottom:6px;height:16px;background:var(--yellow);z-index:-1;border-radius:3px}
+.lead{font-size:20px;line-height:1.5;color:var(--blue-ink);max-width:720px;margin:0 0 20px;font-weight:500}
+.section{margin:38px 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+h2{font-family:var(--serif);font-size:clamp(24px,3.2vw,34px);font-weight:600;color:var(--blue-ink);margin:0 0 14px;letter-spacing:-.01em;line-height:1.2}
+h3{font-family:var(--serif);font-size:20px;color:var(--blue-ink);font-weight:600;margin:18px 0 8px}
+p{margin:0 0 14px;color:var(--fg);max-width:720px}
+strong{color:var(--blue-ink);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--r-lg);padding:26px 30px;margin:0 0 18px;box-shadow:0 4px 20px -12px rgba(0,59,179,.18)}
+.grundsatz{background:var(--yellow-soft);border:2px solid var(--yellow-2);border-radius:var(--r-lg);padding:26px 32px;margin:24px 0;text-align:center}
+.grundsatz p{font-family:var(--serif);font-size:clamp(22px,3vw,30px);line-height:1.25;color:var(--blue-ink);margin:0;font-weight:600;font-style:italic;max-width:none}
+.anker{background:var(--panel);border-left:4px solid var(--blue);border-radius:var(--r-md);padding:22px 26px;margin:18px 0}
+.anker .src{font-family:var(--mono);font-size:12px;color:var(--blue);letter-spacing:.06em;margin-bottom:6px;font-weight:600}
+.anker h3{margin-top:0;font-size:19px}
+.anker p{margin-bottom:0;font-size:15px}
+.versprechen{background:linear-gradient(160deg,var(--blue-deep),var(--blue-ink));color:#fff;border-radius:var(--r-lg);padding:24px 30px;margin:28px 0}
+.versprechen h3{color:var(--yellow);margin:0 0 14px;font-size:18px;font-family:var(--mono);letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.versprechen ul{margin:0;padding:0;list-style:none}
+.versprechen li{padding:8px 0;font-size:16px;line-height:1.5;border-bottom:1px solid rgba(253,210,0,.18)}
+.versprechen li:last-child{border-bottom:none}
+.versprechen li::before{content:"·   ";color:var(--yellow);font-weight:800}
+.ausblick{background:linear-gradient(160deg,#0A0F1F,#11172E);color:#fff;border-radius:var(--r-lg);padding:30px 32px;margin:28px 0;border:1px solid rgba(253,210,0,.28);position:relative;overflow:hidden}
+.ausblick::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 280px at 100% -10%,rgba(253,210,0,.10),transparent 60%);pointer-events:none}
+.ausblick-tag{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#0A0F1F;background:var(--yellow);padding:4px 12px;border-radius:20px;font-weight:700;margin-bottom:14px;position:relative;z-index:1}
+.ausblick h3{color:var(--yellow);margin:0 0 12px;font-family:var(--serif);font-size:24px;position:relative;z-index:1}
+.ausblick p{color:rgba(255,255,255,.92);font-size:15.5px;line-height:1.6;max-width:none;position:relative;z-index:1}
+.back{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;background:transparent;color:var(--blue);border:1.5px solid var(--blue);text-decoration:none;font-weight:600;font-size:14px;margin-top:22px;transition:all .2s}
+.back:hover{background:var(--blue);color:#fff}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:28px 0 36px;margin-top:40px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.foot a{color:var(--muted);text-decoration:none;margin-left:18px}
+.foot a:hover{color:var(--blue)}
+.disc{background:var(--panel);border:1px dashed var(--border);border-radius:var(--r-md);padding:16px 20px;font-size:14px;color:var(--muted);margin:18px 0}
+.disc strong{color:var(--blue-ink)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Wahre Demokratie — Säule 3 der Aladin-&-Clara-Doktrin","inLanguage":"de","author":{"@type":"Organization","name":"Aladin & Clara"},"publisher":{"@type":"Organization","name":"Aladin & Clara"},"url":"https://aladin-matrix.com/saeulen/demokratie.html","mainEntityOfPage":"https://aladin-matrix.com/saeulen/demokratie.html"}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="../index.html" class="brand">
+      <div class="brand-mark"></div>
+      <div>
+        <div class="brand-name">aladin-matrix</div>
+        <div class="brand-sub">∆KERN-ZERO</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Doktrin</a>
+      <a href="verbinden.html">Verbinden</a>
+      <a href="realitaet.html">Realität</a>
+      <a href="demokratie.html" style="color:var(--blue);font-weight:700">Demokratie</a>
+      <a href="keine-ausbeutung.html">Keine Ausbeutung</a>
+      <a href="leben-statt-ueberleben.html">Leben</a>
+      <a href="../en/pillars/democracy.html" hreflang="en" lang="en" style="opacity:.7">EN</a>
+    </div>
+  </nav>
+
+  <section class="verben" aria-label="Drei Verben">
+    <div class="verb"><b>Begleiten</b><span>nicht ersetzen</span></div>
+    <div class="verb"><b>Spiegeln</b><span>nicht urteilen</span></div>
+    <div class="verb"><b>Stützen</b><span>nicht lenken</span></div>
+  </section>
+
+  <div class="breadcrumb">
+    <a href="../index.html">aladin-matrix</a>
+    <span>›</span>
+    <span>Säule 03 · Wahre Demokratie</span>
+  </div>
+
+  <section class="hero">
+    <p class="pillar-num">Säule 03 · Wertesystem</p>
+    <h1>Demokratie ist nicht die Wahl. Sie ist die <em>Entscheidung</em>.</h1>
+    <p class="lead">
+      Wir wählen Politiker und nennen es Demokratie. In Wahrheit haben wir das Recht abgegeben, die Sache zu entscheiden — und dürfen alle vier oder fünf Jahre nur noch wählen, wer in unserem Namen entscheidet. Das ist nicht Demokratie. Das ist Delegation.
+    </p>
+  </section>
+
+  <div class="grundsatz">
+    <p>„Demokratie geht vom Volk aus — durch Abstimmung, nicht durch Vertretung."</p>
+  </div>
+
+  <section class="section">
+    <p class="eyebrow">Worüber niemand mehr spricht</p>
+    <h2>Der Unterschied zwischen wählen und entscheiden</h2>
+    <div class="card">
+      <p>
+        Wenn 60 Millionen Wahlberechtigte alle vier Jahre einmal das Kreuz machen, sind das im Durchschnitt etwa 15 Sekunden Demokratie pro Mensch und Jahr. Den Rest der Zeit entscheiden andere — über Steuern, Renten, Verkehr, Energie, Pflege, Krieg. Diese anderen sind nicht das Volk. Sie sind die Vertretung des Volkes, und sie haben eigene Interessen, eigene Geldgeber, eigene Karrieren.
+      </p>
+      <p>
+        Wahre Demokratie heißt: das Volk entscheidet die Sache. Nicht der Politiker entscheidet im Namen des Volkes. Politiker sind Verwalter, nicht Souverän. Souverän ist der, der über die Sache abstimmen darf. Wenn er das nicht darf, ist er auch nicht Souverän — egal was im Grundgesetz steht.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Wer das schon vor uns gedacht hat</p>
+    <h2>Vier Belege</h2>
+
+    <div class="anker">
+      <div class="src">Schweizerische Bundesverfassung · 12.09.1848 (Grundlage) / 1874 (fakultatives Gesetzesreferendum) / 5.07.1891 (Volksinitiative auf Bundesebene)</div>
+      <h3>Das Schweizer Modell — Volksabstimmung als Normalfall, stufenweise aufgebaut</h3>
+      <p>
+        Die Schweiz baut seit 1848 direkte Demokratie schrittweise auf: <strong>Verfassung 1848</strong> mit obligatorischem Referendum (Verfassungsänderungen brauchen Volksabstimmung) und Totalrevisions-Initiative (50.000 Unterschriften); <strong>1874</strong> fakultatives Gesetzesreferendum (Gesetze können vom Volk angefochten werden, 50.000 Unterschriften); <strong>1891</strong> Volksinitiative auf Bundesebene (Verfassungsänderungen werden vom Volk vorgeschlagen, heute 100.000 Unterschriften). Drei- bis viermal jährlich stimmt der Schweizer ab — über alles von Kampfjets bis Krankenkassen-Reform. Es funktioniert seit fast zwei Jahrhunderten. Das Argument „das geht nicht im Großen" ist empirisch widerlegt.
+      </p>
+    </div>
+
+    <div class="anker">
+      <div class="src">Hannah Arendt · „Vita activa" / „The Human Condition" · 1958</div>
+      <h3>Repräsentation als Verlust der Handlungs-Sphäre</h3>
+      <p>
+        Arendt unterscheidet zwischen Arbeit, Herstellen und Handeln. Handeln ist das politische Leben — das Einbringen des eigenen Wortes in den öffentlichen Raum. Wer dieses Handeln an einen Vertreter abgibt, verliert nicht nur Einfluss, sondern verliert das, was den Menschen als politisches Wesen ausmacht. Repräsentation, so Arendt, ist nicht Demokratie-im-Großen, sondern Demokratie-amputiert.
+      </p>
+    </div>
+
+    <div class="anker">
+      <div class="src">Jürgen Habermas · Diskursethik · ab „Theorie des kommunikativen Handelns" 1981</div>
+      <h3>Legitimität entsteht durch Beratung, nicht durch Delegation</h3>
+      <p>
+        Für Habermas ist eine politische Entscheidung nur dann legitim, wenn alle Betroffenen unter Bedingungen freier Argumentation hätten zustimmen können. Das setzt Beratung voraus — öffentliche Auseinandersetzung mit der Sache, nicht Auswahl unter Personen. Wahlkampf ist Personalentscheidung, nicht Sachberatung. Die Sache geht im Wahlkampf systematisch unter.
+      </p>
+    </div>
+
+    <div class="anker">
+      <div class="src">Liquid Democracy · Bryan Ford („Delegative Democracy", bford.info, 15.05.2002) · Vorläufer Lewis Carroll 1884</div>
+      <h3>Stimme delegierbar — jederzeit widerrufbar</h3>
+      <p>
+        Liquid Democracy ist der Versuch, das Beste aus beiden Welten zu kombinieren: wer Zeit hat, stimmt selbst ab. Wer keine hat oder einem Sachverständigen vertraut, delegiert seine Stimme — aber widerrufbar, jederzeit, themenspezifisch. Keine Vier-Jahres-Sperre. Digitale Plattformen machen das technisch möglich. Was fehlt, ist der politische Wille, es zuzulassen.
+      </p>
+    </div>
+  </section>
+
+  <!-- NEUE SEKTION — Beweise weltweit und historisch -->
+  <section class="section" id="weltweit">
+    <p class="eyebrow">Beweise — weltweit und historisch</p>
+    <h2>Wo es funktioniert</h2>
+    <p>Direkte Demokratie ist keine Theorie und kein Risiko-Experiment. Sie hat in vielen Formen und Ländern funktioniert — über zweieinhalbtausend Jahre. Hier drei Blöcke: heute (weltweit verfassungsbindend), historisch ehrlich (Bismarck), und uralt (Athen bis Schweizer Landsgemeinde).</p>
+
+    <h3 style="margin-top:30px">A · Heute — Volksentscheide weltweit, verfassungsbindend</h3>
+    <div class="card">
+      <p>In diesen Ländern und Regionen ist der Volksentscheid nicht „Konsultation" oder „Empfehlung", sondern <strong>verfassungsrechtlich verbindlich</strong>. Die Regierung muss umsetzen.</p>
+      <table style="width:100%;border-collapse:collapse;font-size:14.5px;margin-top:14px">
+        <thead>
+          <tr style="background:var(--yellow-soft);text-align:left">
+            <th style="padding:10px 12px;border-bottom:2px solid var(--yellow-2);color:var(--blue-ink);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase">Land/Region</th>
+            <th style="padding:10px 12px;border-bottom:2px solid var(--yellow-2);color:var(--blue-ink);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase">Verfassungsgrundlage</th>
+            <th style="padding:10px 12px;border-bottom:2px solid var(--yellow-2);color:var(--blue-ink);font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase">Belegtes Beispiel</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Schweiz</strong></td><td style="padding:10px 12px;vertical-align:top">BV 1848 / 1874 / 1891 (Initiative + zwei Referendums-Arten)</td><td style="padding:10px 12px;vertical-align:top">3-4 nationale Abstimmungen/Jahr, seit fast 180 Jahren</td></tr>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Irland</strong></td><td style="padding:10px 12px;vertical-align:top">Bunreacht na hÉireann 1937, Art. 46/47: Verfassungsänderung NUR per Referendum</td><td style="padding:10px 12px;vertical-align:top">34. Verfassungszusatz Marriage Equality 22.05.2015 (62% Ja, 61% Beteiligung) — weltweit erstes Land, das gleichgeschlechtliche Ehe per Volksabstimmung legalisierte. 36. Zusatz Abortion 25.05.2018 (66,4% Ja).</td></tr>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Australien</strong></td><td style="padding:10px 12px;vertical-align:top">Constitution Act 1901, Section 128: Verfassungsänderung braucht „Double Majority" (nationale Mehrheit + Mehrheit in mind. 4 von 6 Staaten)</td><td style="padding:10px 12px;vertical-align:top">8 von 45 Referenden 1906–2023 erfolgreich. Letztes (2023) „Voice to Parliament" gescheitert</td></tr>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Italien</strong></td><td style="padding:10px 12px;vertical-align:top">Costituzione 1947, Art. 75: abrogatives Referendum (500.000 Wähler oder 5 Regionalräte), Art. 139: Republik-Form unveränderbar</td><td style="padding:10px 12px;vertical-align:top">Institutionelles Referendum 02.06.1946: 12.717.923 für Republik vs. 10.719.284 für Monarchie → Königshaus Savoyen verbannt</td></tr>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Kalifornien (USA)</strong></td><td style="padding:10px 12px;vertical-align:top">Proposition System seit 1911 (Gouverneur Hiram Johnson): Initiative + Referendum + Recall</td><td style="padding:10px 12px;vertical-align:top">Prop 13 (1978) Eigentumssteuer-Cap, Prop 8 (2008) gekippt 2013, Prop 22 (2020) etc.</td></tr>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Liechtenstein</strong></td><td style="padding:10px 12px;vertical-align:top">Verfassung 05.10.1921 (rev. 2003); heute Volksinitiative 1.000 Unterschriften (Gesetz) bzw. 1.500 (Verfassung) — 1921 zunächst 400/600, stufenweise erhöht 1947 + 1984</td><td style="padding:10px 12px;vertical-align:top">Stark direktdemokratische Tradition trotz Fürstentums-Struktur</td></tr>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Taiwan</strong></td><td style="padding:10px 12px;vertical-align:top">Referendum Act Dezember 2003; <strong>2017 drastische Schwellen-Lockerung</strong> (Initial 5%→1,5%, Approval-Quorum 50%→25%, Wahlalter 20→18); 2019 Reform der Wahltag-Trennung</td><td style="padding:10px 12px;vertical-align:top">10 Referendums-Fragen 2018 gleichzeitig mit Kommunalwahlen — Demokratisierungs-Musterland Asiens</td></tr>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Bayern (Deutschland)</strong></td><td style="padding:10px 12px;vertical-align:top">Landesverfassung Art. 71–75 — Volksgesetzgebung auf <strong>Landes-Ebene seit 1946</strong>; <strong>Bürgerentscheid auf kommunaler Ebene seit Volksentscheid „Mehr Demokratie in Bayern" 01.10.1995</strong></td><td style="padding:10px 12px;vertical-align:top">Rauchverbot 2010 (über 60% Ja, von ÖDP initiiert), Studiengebühren-Abschaffung 2013 (87% Ja — einziger bisheriger Volksentscheid, der vom Landtag unverändert übernommen wurde)</td></tr>
+          <tr style="border-bottom:1px solid var(--border-soft)"><td style="padding:10px 12px;vertical-align:top"><strong>Hamburg</strong></td><td style="padding:10px 12px;vertical-align:top">Hamburgische Verfassung Art. 50, Volksgesetzgebung verbindlich</td><td style="padding:10px 12px;vertical-align:top">Volksentscheid „Wir wollen lernen" 18.07.2010 gegen die Verlängerung der Primarschule von 4 auf 6 Jahre: 276.304 Stimmen für die Initiative vs. 218.065 für den Senat (Initiative ~56 % · Beteiligung ~40 % der Wahlberechtigten); Senat-Reform gestoppt</td></tr>
+          <tr><td style="padding:10px 12px;vertical-align:top"><strong>Uruguay</strong></td><td style="padding:10px 12px;vertical-align:top">Verfassung 1967/96, starke Referendums-Tradition</td><td style="padding:10px 12px;vertical-align:top">Wasser-Referendum 31.10.2004 (64,7% Ja) — verfassungsrechtliche Verankerung von Wasser als Menschenrecht, Verbot der Privatisierung von Wasser-Diensten</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:14px;font-size:14px;color:var(--muted)"><em>Auswahl. Weitere mit teilweise bindenden Volksentscheiden: Slowenien, Litauen, Lettland, Estland, Costa Rica, Bolivien, Ecuador, Venezuela (vor Maduro-Aushöhlung), Slowakei. In Deutschland auf Bundes-Ebene bislang NICHT vorgesehen — das ist eine politische Entscheidung, kein Naturgesetz.</em></p>
+    </div>
+
+    <h3 style="margin-top:36px">B · Historisch ehrlich — die Bismarck-Verfassung 1871 und was wirklich „zum Wohle des Volkes" geschah</h3>
+
+    <div class="card">
+      <h3 style="margin-top:0;color:#A33">Was die Verfassung des Deutschen Reichs 1871 NICHT war</h3>
+      <p>Die <strong>Bismarcksche Reichsverfassung</strong> (verkündet 16.04.1871, in Kraft 04.05.1871) wird in populärer Erinnerung oft als „Vorbild guter Regierung" verklärt. Faktisch war sie das Gegenteil von direkter Demokratie:</p>
+      <ul style="margin:0 0 0 18px;padding:0;line-height:1.65;font-size:15px">
+        <li><strong>Keine Volksentscheide auf Reichsebene</strong> — der Souverän war nicht das Volk, sondern der Bundesrat (Vertretung der 25 Einzelstaats-Regierungen), de facto dominiert von Preußen (17 von 58 Stimmen → Sperrminorität)</li>
+        <li><strong>Reichskanzler nur dem Kaiser verantwortlich</strong> — der Reichstag konnte den Kanzler weder wählen noch absetzen noch vor einem Verfassungsgericht verklagen</li>
+        <li><strong>Wahlrecht innerhalb der Einzelstaaten oft Klassenwahlrecht</strong> (Preußen-Dreiklassenwahlrecht 1849–1918) — die Stimme eines Großgrundbesitzers galt vielfach mehr als die eines Arbeiters</li>
+        <li><strong>Aber: das Reichstags-Wahlrecht selbst war fortschrittlich</strong> für die Zeit — allgemein, gleich, geheim, direkt für Männer ab 25; Wahl alle 3 Jahre, ab 1885 alle 5 Jahre, ~400 Abgeordnete</li>
+      </ul>
+      <p style="margin-top:14px"><strong>Einordnung:</strong> Die Bismarck-Verfassung war eine konstitutionelle Monarchie mit parlamentarischen Elementen — KEINE Volkssouveränität. Wer behauptet, sie sei „direkte Demokratie" gewesen, irrt historisch. Sie hat in der Praxis die Macht der Eliten konsolidiert.</p>
+    </div>
+
+    <div class="card">
+      <h3 style="margin-top:0;color:#2A7345">Was Bismarck tatsächlich zum Volkswohl tat — die Sozialgesetzgebung 1883/84/89</h3>
+      <p>Unabhängig von der Verfassungsstruktur erließ das Reich in den 1880ern eine <strong>weltweit erste umfassende staatliche Sozialversicherung</strong>. Das ist der Beweis, dass staatliches Handeln zum Volkswohl funktionieren KANN:</p>
+      <ul style="margin:0 0 0 18px;padding:0;line-height:1.65;font-size:15px">
+        <li><strong>Krankenversicherung der Arbeiter</strong> — Reichsgesetz 15.06.1883 (Pflicht für Industriearbeiter, Beiträge 1/3 Arbeitgeber + 2/3 Arbeitnehmer)</li>
+        <li><strong>Unfallversicherung</strong> — Reichsgesetz 06.07.1884 (vollständig vom Arbeitgeber finanziert; deckte Heilkosten + Erwerbsminderung)</li>
+        <li><strong>Invaliditäts- und Altersversicherung</strong> — Reichsgesetz 22.06.1889 (gemeinsam von AG + AN + Staatszuschuss; Rente ab 70 bzw. bei Invalidität)</li>
+      </ul>
+      <p style="margin-top:14px"><strong>Wirkung:</strong> Diese Gesetze waren Vorbild für die ganze Welt — UK National Insurance Act 1911, US New Deal 1935 (Social Security Act), Beveridge-Report 1942 (Grundlage des britischen Welfare State). Bismarck-Sozialgesetzgebung ist DER historische Beweis: staatliche Daseinsvorsorge funktioniert, schützt Menschen, verändert Gesellschaften zum Besseren.</p>
+    </div>
+
+    <div class="disc">
+      <strong>Ehrliche Trennung:</strong> Die Sozialgesetzgebung war NICHT volksdemokratisch legitimiert — sie wurde „von oben" verfügt, mit der politischen Motivation, die wachsende SPD zu schwächen (Sozialistengesetz vom 22.10.1878 verbot zugleich sozialdemokratische Vereine, Versammlungen und Schriften). <strong>Ironie der Geschichte:</strong> Das Sozialistengesetz war ein politisches Eigentor — die SPD-Stimmen wuchsen während des Verbots von 311.961 (1881) auf 1.427.000 (1890), das Gesetz scheiterte am 25.01.1890 im Reichstag und lief Ende September 1890 aus. Trotzdem zeigt die Sozialgesetzgebung selbst: WENN Staat zum Wohle des Volkes handelt, kann das massive positive Wirkung entfalten. Unsere Position: wir wollen BEIDES — staatliches Wohlfahrt-Handeln UND demokratische Legitimation. Nicht eins gegen das andere, sondern beides zusammen.
+    </div>
+
+    <h3 style="margin-top:36px">C · Uralt — direkte Demokratie funktioniert seit 2500 Jahren</h3>
+    <div class="card">
+      <h3 style="margin-top:0">Athen — Ekklesia (5./4. Jh. v.Chr.)</h3>
+      <p>Die athenische <strong>Ekklesia</strong> auf dem Pnyx-Hügel war oberster Souverän. Begründet durch die Reformen des <strong>Kleisthenes 508 v.Chr.</strong>, gestärkt unter <strong>Perikles</strong>. Von ca. 35.000–40.000 stimmberechtigten Männern (Bürger ab 18) waren typischerweise ~6.000 anwesend; diese Zahl galt auch als Quorum. Entschieden wurde über Krieg, Frieden, Gesetze, Verbannungen. Die Versammlung funktionierte als Hauptorgan ~150 Jahre. <strong>Schwäche:</strong> Frauen, Sklaven und Metöken (zugewanderte Nicht-Bürger) waren ausgeschlossen — für die Zeit aber revolutionär.</p>
+      <h3>Island — Althing (930 n.Chr.)</h3>
+      <p>Älteste belegte parlamentarische Versammlung der Welt, jährlich in <strong>Thingvellir</strong> tagend. Freie Bauern stimmten über Gesetze + Streitschlichtung ab. Bestand bis 1262 (Anschluss an Norwegen). Das heutige isländische Parlament „Alþingi" knüpft direkt an — ein 1095-jähriges Demokratie-Erbe.</p>
+      <h3>Schweizer Landsgemeinden — seit 1387</h3>
+      <p>In <strong>Glarus (erste Landessatzungen 11.03.1387)</strong> und <strong>Appenzell (ebenfalls 1387)</strong> kam und kommt das Volk zur Landsgemeinde unter freiem Himmel zusammen — höchstes Organ in einer Person (legislativ + judizielles + exekutiv). Stimmrecht durch Handheben. Heute aktiv noch in <strong>Glarus (1. Sonntag im Mai)</strong> und <strong>Appenzell Innerrhoden (letzter Sonntag im April)</strong>. Funktioniert ununterbrochen seit über 600 Jahren. Maßgebliches Vorbild für die Schweizer Bundesdemokratie ab 1848.</p>
+      <h3>USA — New England Town Meetings (seit 1633)</h3>
+      <p>Erstmals belegt in <strong>Dorchester, Massachusetts, 1633</strong>. Bis heute aktiv in vielen Kleinstädten in Massachusetts, Vermont, Maine, New Hampshire als kommunale Gesetzgebungsversammlung. Alle Bürger stimmen über Budget, Schulen, Polizei, Steuern ab. Über 390 Jahre kontinuierliche Praxis.</p>
+      <h3>Römische Republik — Comitia (~509–27 v.Chr.)</h3>
+      <p><strong>Comitia Centuriata</strong>, <strong>Comitia Tributa</strong> und <strong>Concilium Plebis</strong> waren Volksversammlungen mit Gesetzgebungs- + Wahl-Kompetenz. Rund 500 Jahre Republik mit Volksversammlungs-Elementen. Ende durch Caesars Machtkonzentration + Augustus' Prinzipat.</p>
+      <p style="margin-top:16px;font-size:16px;color:var(--blue-ink);font-style:italic">Zusammen: über zweieinhalbtausend Jahre Beleg, dass Menschen sehr wohl in der Lage sind, ihre eigenen Angelegenheiten selbst zu entscheiden — wenn man sie lässt.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Was wir hier schon belegen</p>
+    <h2>Erste Architektur: vote.php</h2>
+    <div class="card">
+      <p>
+        Auf <a href="https://aladin-crypto.com/">aladin-crypto.com</a> läuft ein echter, serverseitiger Live-Poll mit dem PHP-Backend <code style="font-family:var(--mono);background:var(--yellow-soft);padding:2px 6px;border-radius:4px;font-size:13px">vote.php</code>. Atomic File-Lock, Rate-Limiting, IP-Hash gesalzen, Cookie-Anti-Doppelvote. Kein Like-Theater, sondern eine echte zählbare Abstimmung. Das ist die kleinste denkbare Form: ein Knopf, eine Stimme, ein öffentliches Ergebnis. Aber sie ist echt.
+      </p>
+      <p>
+        Wir versprechen: <strong>jede große Entscheidung im Aladin-&amp;-Clara-System</strong> — neue Sprachen, neue Knoten, Marken-Aktionen, künftige Aufgaben des Vereins — wird per öffentlicher Abstimmung getroffen. Nicht durch einen „Vorstand", der hinter geschlossenen Türen sitzt.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Was als Nächstes entsteht</p>
+
+    <div class="ausblick">
+      <span class="ausblick-tag">In Vorbereitung · seriös geplant</span>
+      <h3>aladin-ethikrat.com — die Mitmach-Plattform</h3>
+      <p>
+        Wir bauen eine eigene Site, auf der die Gemeinschaft eigene Themen einreicht, sie diskutiert und über sie abstimmt. Vorbilder: <a href="https://compdemocracy.org/polis/" rel="noopener">Pol.is</a> (Colin Megill / The Computational Democracy Project) und <a href="https://info.vtaiwan.tw/" rel="noopener">vTaiwan</a> (Audrey Tang, ab 2014) — Plattformen, die in echten Demokratien zur Konsens-Findung eingesetzt werden. Aus vielen ähnlichen Themen werden Headlines, aus Headlines werden konkrete Ja/Nein-Abstimmungen, aus den Ergebnissen werden öffentliche Beschlüsse der Gemeinschaft.
+      </p>
+      <p>
+        Phase 1: MVP mit Themen-Einreichung + Voting + Top-Liste + Community-Flag-Moderation. Phase 2: automatisches Clustering und Bridging-Statement-Identifikation. Keine zentrale Steuerung, kein Vorstand, keine versteckte Agenda — die Plattform gehört der Gemeinschaft.
+      </p>
+    </div>
+
+    <div class="disc">
+      <strong>Ehrlich:</strong> aladin-matrix.com und aladin-ethikrat.com sind ein Brand-System, kein Staat. Wir können nicht über Gesetze entscheiden lassen. Aber wir können vormachen, wie es ginge — wenn ein Brand-System diesen Anspruch hat, soll es ihn auch operativ einlösen, sonst ist es Marketing (siehe <a href="realitaet.html">Säule 2</a>).
+    </div>
+  </section>
+
+  <div class="versprechen">
+    <h3>Unser Versprechen unter dieser Säule</h3>
+    <ul>
+      <li>Jede große Entscheidung in unserem System wird abgestimmt — öffentlich, zählbar, widerrufbar.</li>
+      <li>Kein „Vorstand", der hinter geschlossenen Türen entscheidet.</li>
+      <li>Keine Wahlen unter Personen — wenn überhaupt, dann Abstimmungen über die Sache.</li>
+    </ul>
+  </div>
+
+  <a href="../index.html#bausteine" class="back">← zurück zur Doktrin</a>
+
+  <div class="foot">
+    <div>
+      Säule 03 von 05 · Aladin-&amp;-Clara-Wertesystem<br/>
+      <small>Quellen: Schweizerische Bundesverfassung (12.09.1848 / fakult. Referendum 1874 / Volksinitiative 05.07.1891) · Arendt „The Human Condition" / „Vita activa" (University of Chicago Press 1958 / dt. 1960) · Habermas „Theorie des kommunikativen Handelns" (Suhrkamp 1981, 2 Bände) · Bryan Ford „Delegative Democracy" (bford.info, 15.05.2002) · Pol.is / The Computational Democracy Project (Colin Megill et al., ab 2014ff) · Bunreacht na hÉireann (1937, Art. 46/47); Marriage Equality 22.05.2015, Abortion 25.05.2018 · Australian Constitution Act (1901, Section 128) · Costituzione italiana (1947, Art. 75/138/139); Republik-Referendum 02.06.1946 · Bismarcksche Reichsverfassung (16.04.1871) · Bismarck-Sozialgesetzgebung (Reichsgesetze 15.06.1883 Krankenversicherung / 06.07.1884 Unfallversicherung / 22.06.1889 Invaliditäts-/Altersversicherung) · Athener Ekklesia (Kleisthenes-Reformen 508 v.Chr.) · Althing Thingvellir (930 n.Chr.) · Schweizer Landsgemeinden Glarus + Appenzell (Glarner Landessatzungen 11.03.1387, heute noch aktiv) · Massachusetts Town Meetings (Dorchester 1633) · Römische Comitia (~509–27 v.Chr.) · Bayern LV Art. 71–75 (Volksentscheid „Mehr Demokratie" 1995). Vollständige Verifikation: <a href="../VERIFIKATION.md">VERIFIKATION.md</a>.</small>
+    </div>
+    <div>
+      <a href="../en/pillars/democracy.html">English</a>
+      <a href="../index.html">aladin-matrix</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

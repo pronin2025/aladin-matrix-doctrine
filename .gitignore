@@ -1,0 +1,21 @@
+# Deploy-ZIPs werden für GitHub nicht commitet — Site ist im website/-Ordner
+*.zip
+
+# OS-Müll
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup-Sicherungen (lokal, nicht öffentlich)
+_Backups/
+
+# Interne Drafts / Arbeits-Dokumente (nicht für Public-Repo)
+website/_drafts/
+
+# Editor-Artefakte
+*~
+*.swp
+*.swo
+.vscode/
+.idea/
+*.bak

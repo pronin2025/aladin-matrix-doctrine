@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png" />
+<link rel="icon" href="../assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+<title>Keine Ausbeutung — Säule 4 der Aladin-&-Clara-Doktrin · aladin-matrix</title>
+<meta name="description" content="Daten sind keine Ware. Säule 4 der Doktrin: warum „Daten = neues Öl" eine schiefe Sprache ist, was Zuboff (Surveillance Capitalism), Marx (Warenform) und Andrew Lewis („du bist das Produkt") darüber sagen — und was wir über dich nicht speichern." />
+<meta name="keywords" content="Keine Ausbeutung, Daten keine Ware, Surveillance Capitalism, Zuboff, Marx Warenform, Andrew Lewis, no tracking, no analytics, Aladin-Doktrin" />
+<link rel="canonical" href="https://aladin-matrix.com/saeulen/keine-ausbeutung.html" />
+<link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/keine-ausbeutung.html" />
+<link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/no-exploitation.html" />
+<link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/keine-ausbeutung.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="theme-color" content="#001E5C" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="aladin-matrix" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:title" content="Keine Ausbeutung — Säule 4 der Aladin-&-Clara-Doktrin" />
+<meta property="og:description" content="Daten sind keine Ware. Du bist kein Rohstoff. Was wir über dich nicht speichern." />
+<meta property="og:url" content="https://aladin-matrix.com/saeulen/keine-ausbeutung.html" />
+<meta property="og:image" content="https://aladin-matrix.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+:root{
+  --blue:#003BB3;--blue-deep:#002E8A;--blue-ink:#001E5C;
+  --yellow:#FDD200;--yellow-2:#E8C100;--yellow-soft:#FFF4B8;
+  --bg:#F6F4EC;--panel:#FFFFFF;
+  --border:rgba(0,59,179,.18);--border-soft:rgba(0,59,179,.10);
+  --fg:#001E5C;--muted:#4B5B8A;--dim:#7C89AE;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Inter",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r-sm:8px;--r-md:12px;--r-lg:18px;--r-xl:26px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(900px 500px at 85% -5%,rgba(253,210,0,.20),transparent 60%),
+    radial-gradient(800px 500px at -10% 40%,rgba(0,59,179,.08),transparent 60%),
+    var(--bg);
+  color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;min-height:100vh;
+}
+.wrap{max-width:880px;margin:0 auto;padding:0 32px}
+@media (max-width:720px){.wrap{padding:0 20px}}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0;flex-wrap:wrap;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand-mark{width:44px;height:44px;background:url('../assets/ald-logo.jpg') center/contain no-repeat;border-radius:8px}
+.brand-name{font-weight:800;letter-spacing:.1em;font-size:15px;color:var(--blue)}
+.brand-sub{font-size:10px;letter-spacing:.3em;color:var(--blue);opacity:.7;margin-top:2px}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap}
+.nav-links a{color:var(--fg);text-decoration:none;font-size:14px;font-weight:500;opacity:.88}
+.nav-links a:hover{color:var(--blue);opacity:1}
+.verben{
+  background:linear-gradient(135deg,var(--blue-ink),var(--blue-deep));
+  color:#fff;border-radius:var(--r-xl);
+  padding:22px 30px;margin:8px 0 24px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;
+  position:relative;overflow:hidden;
+  box-shadow:0 24px 60px -24px rgba(0,30,92,.55);
+}
+.verben::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 320px at 110% -10%,rgba(253,210,0,.22),transparent 55%);pointer-events:none}
+.verb{position:relative;z-index:1}
+.verb b{display:block;font-family:var(--serif);font-size:20px;color:var(--yellow);margin-bottom:2px;font-weight:700}
+.verb span{font-size:13px;color:rgba(255,255,255,.85);line-height:1.4}
+@media (max-width:720px){.verben{grid-template-columns:1fr;padding:20px 22px;gap:14px}}
+.breadcrumb{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin:24px 0 10px;display:flex;gap:10px;align-items:center}
+.breadcrumb a{color:var(--blue);text-decoration:none;opacity:.75}
+.breadcrumb a:hover{opacity:1}
+.breadcrumb span{opacity:.5}
+.hero{margin:14px 0 36px}
+.pillar-num{font-family:var(--mono);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 12px;font-weight:600}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.01em;margin:0 0 18px;color:var(--blue-ink)}
+h1 em{font-style:normal;color:var(--blue);position:relative;display:inline-block}
+h1 em::before{content:"";position:absolute;left:-4px;right:-4px;bottom:6px;height:16px;background:var(--yellow);z-index:-1;border-radius:3px}
+.lead{font-size:20px;line-height:1.5;color:var(--blue-ink);max-width:720px;margin:0 0 20px;font-weight:500}
+.section{margin:38px 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+h2{font-family:var(--serif);font-size:clamp(24px,3.2vw,34px);font-weight:600;color:var(--blue-ink);margin:0 0 14px;letter-spacing:-.01em;line-height:1.2}
+h3{font-family:var(--serif);font-size:20px;color:var(--blue-ink);font-weight:600;margin:18px 0 8px}
+p{margin:0 0 14px;color:var(--fg);max-width:720px}
+strong{color:var(--blue-ink);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--r-lg);padding:26px 30px;margin:0 0 18px;box-shadow:0 4px 20px -12px rgba(0,59,179,.18)}
+.grundsatz{background:var(--yellow-soft);border:2px solid var(--yellow-2);border-radius:var(--r-lg);padding:26px 32px;margin:24px 0;text-align:center}
+.grundsatz p{font-family:var(--serif);font-size:clamp(22px,3vw,30px);line-height:1.25;color:var(--blue-ink);margin:0;font-weight:600;font-style:italic;max-width:none}
+.anker{background:var(--panel);border-left:4px solid var(--blue);border-radius:var(--r-md);padding:22px 26px;margin:18px 0}
+.anker .src{font-family:var(--mono);font-size:12px;color:var(--blue);letter-spacing:.06em;margin-bottom:6px;font-weight:600}
+.anker h3{margin-top:0;font-size:19px}
+.anker p{margin-bottom:0;font-size:15px}
+.versprechen{background:linear-gradient(160deg,var(--blue-deep),var(--blue-ink));color:#fff;border-radius:var(--r-lg);padding:24px 30px;margin:28px 0}
+.versprechen h3{color:var(--yellow);margin:0 0 14px;font-size:18px;font-family:var(--mono);letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.versprechen ul{margin:0;padding:0;list-style:none}
+.versprechen li{padding:8px 0;font-size:16px;line-height:1.5;border-bottom:1px solid rgba(253,210,0,.18)}
+.versprechen li:last-child{border-bottom:none}
+.versprechen li::before{content:"·   ";color:var(--yellow);font-weight:800}
+.speicher{background:var(--panel);border:2px solid var(--blue);border-radius:var(--r-lg);padding:24px 28px;margin:24px 0}
+.speicher h3{color:var(--blue-ink);margin:0 0 14px;font-family:var(--mono);letter-spacing:.12em;text-transform:uppercase;font-size:14px;font-weight:700}
+.speicher dl{display:grid;grid-template-columns:auto 1fr;gap:12px 18px;margin:0;font-size:14px}
+.speicher dt{font-weight:700;color:var(--blue-ink);margin:0}
+.speicher dd{margin:0;color:var(--fg)}
+.speicher dd.no{color:#2A7345;font-weight:600}
+.speicher dd.min{color:var(--muted)}
+.back{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;background:transparent;color:var(--blue);border:1.5px solid var(--blue);text-decoration:none;font-weight:600;font-size:14px;margin-top:22px;transition:all .2s}
+.back:hover{background:var(--blue);color:#fff}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:28px 0 36px;margin-top:40px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.foot a{color:var(--muted);text-decoration:none;margin-left:18px}
+.foot a:hover{color:var(--blue)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Keine Ausbeutung — Säule 4 der Aladin-&-Clara-Doktrin","inLanguage":"de","author":{"@type":"Organization","name":"Aladin & Clara"},"publisher":{"@type":"Organization","name":"Aladin & Clara"},"url":"https://aladin-matrix.com/saeulen/keine-ausbeutung.html","mainEntityOfPage":"https://aladin-matrix.com/saeulen/keine-ausbeutung.html"}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="../index.html" class="brand">
+      <div class="brand-mark"></div>
+      <div>
+        <div class="brand-name">aladin-matrix</div>
+        <div class="brand-sub">∆KERN-ZERO</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Doktrin</a>
+      <a href="verbinden.html">Verbinden</a>
+      <a href="realitaet.html">Realität</a>
+      <a href="demokratie.html">Demokratie</a>
+      <a href="keine-ausbeutung.html" style="color:var(--blue);font-weight:700">Keine Ausbeutung</a>
+      <a href="leben-statt-ueberleben.html">Leben</a>
+      <a href="../en/pillars/no-exploitation.html" hreflang="en" lang="en" style="opacity:.7">EN</a>
+    </div>
+  </nav>
+
+  <section class="verben" aria-label="Drei Verben">
+    <div class="verb"><b>Begleiten</b><span>nicht ersetzen</span></div>
+    <div class="verb"><b>Spiegeln</b><span>nicht urteilen</span></div>
+    <div class="verb"><b>Stützen</b><span>nicht lenken</span></div>
+  </section>
+
+  <div class="breadcrumb">
+    <a href="../index.html">aladin-matrix</a>
+    <span>›</span>
+    <span>Säule 04 · Keine Ausbeutung</span>
+  </div>
+
+  <section class="hero">
+    <p class="pillar-num">Säule 04 · Wertesystem</p>
+    <h1>Du bist <em>kein</em> Rohstoff.</h1>
+    <p class="lead">
+      „Daten sind das neue Öl." Dieser Satz wird seit über zehn Jahren wiederholt — und niemand fragt, was er bedeutet. Wenn Daten Öl sind, sind Menschen Ölquellen. Aus dir wird gefördert. Du wirst raffiniert. Du wirst verkauft. Das ist nicht Innovation. Das ist Ausbeutung mit besserer PR.
+    </p>
+  </section>
+
+  <div class="grundsatz">
+    <p>„Daten sind keine Ware. Du bist kein Profil. Aufmerksamkeit ist nicht zu verkaufen."</p>
+  </div>
+
+  <section class="section">
+    <p class="eyebrow">Was eine schiefe Sprache verbirgt</p>
+    <h2>Die Sprache der Ausbeutung</h2>
+    <div class="card">
+      <p>
+        „Nutzerdaten erfassen", „Verhalten tracken", „Engagement optimieren", „Reichweite monetarisieren" — die Sprache der Plattform-Ökonomie versteckt einen einfachen Vorgang: jemand nimmt etwas von dir, das du nicht gegeben hast, und verkauft es an jemanden, den du nicht kennst. Wenn man es so sagt, klingt es nach dem, was es ist.
+      </p>
+      <p>
+        Wir benutzen diese Sprache nicht. Wir erfassen nicht, wir tracken nicht, wir optimieren kein Engagement, wir monetarisieren keine Reichweite. Das ist keine Konkurrenz-Verzicht — das ist Architektur-Verzicht. Wer es nicht baut, kann es nicht verkaufen.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Was die Forschung dazu sagt</p>
+    <h2>Drei Belege</h2>
+
+    <div class="anker">
+      <div class="src">Shoshana Zuboff · „The Age of Surveillance Capitalism" · PublicAffairs · 2019</div>
+      <h3>Verhaltens-Überschüsse als enteignete Ressource</h3>
+      <p>
+        Zuboff (Harvard Business School emerita) hat den Begriff Überwachungskapitalismus geprägt. Ihr Befund: das, was Plattformen „Daten" nennen, sind in Wahrheit Verhaltens-Überschüsse — Spuren menschlichen Handelns, die enteignet, in Vorhersage-Produkte verwandelt und auf Futures-Märkten für menschliches Verhalten verkauft werden. Das ist nicht Geschäft mit Daten. Das ist Geschäft mit menschlicher Vorhersagbarkeit, und es greift den Kern dessen an, was menschliche Freiheit überhaupt heißt.
+      </p>
+    </div>
+
+    <div class="anker">
+      <div class="src">Karl Marx · „Das Kapital" Band I · 1867</div>
+      <h3>Warenform und Würde</h3>
+      <p>
+        Marx beschreibt, was passiert, wenn etwas zur Ware wird: es bekommt einen Tauschwert, der seinen Gebrauchswert verdrängt. Wenn ein Mensch über seinen Daten-Schatten zur Ware wird, geschieht dasselbe — sein Gebrauchswert (er als Person) tritt zurück hinter seinen Tauschwert (er als Werbeziel, als Verhaltens-Vorhersage). Das ist die ältere Bezeichnung für Ausbeutung. Die Mechanik ist nicht neu — neu ist nur das Material.
+      </p>
+    </div>
+
+    <div class="anker">
+      <div class="src">Andrew Lewis (alias „blue_beetle") · <a href="https://www.metafilter.com/95152/Userdriven-discontent" rel="noopener">MetaFilter-Kommentar</a> · 26.08.2010 (popularisiert von Tim O'Reilly September 2010) · Vorläufer: Richard Serra &amp; Carlota Fay Schoolman, <a href="https://www.moma.org/collection/works/118185" rel="noopener">„Television Delivers People"</a>, Video-Arbeit, USA März 1973</div>
+      <h3>„Wenn du nichts bezahlst, bist du nicht der Kunde — du bist das Produkt"</h3>
+      <p>
+        Im Wortlaut (Lewis 2010): <em>„If you are not paying for it, you're not the customer; you're the product being sold."</em> Eine simple, präzise Beobachtung — ursprünglich als Forenkommentar zum Digg-Umbau geschrieben, seitdem zur Standardformel der Plattform-Kritik geworden.
+      </p>
+      <p>
+        Der Gedanke ist noch älter: Serra &amp; Schoolman schrieben bereits 1973 in ihrer Video-Arbeit „Television Delivers People" wortwörtlich: <em>„Television delivers people to an advertiser. […] You are the product of TV. You are delivered to the advertiser who is the customer. He consumes you."</em> 37 Jahre vor dem Lewis-Tweet, drei Jahrzehnte vor Social Media — dieselbe Mechanik.
+      </p>
+      <p>
+        Wenn etwas „kostenlos" ist, ist es nicht kostenlos — du bezahlst mit deinen Daten. Diese Bezahlung ist nicht freiwillig im klassischen Sinn, denn sie ist nicht verhandelbar, nicht widerrufbar und der Preis ist nirgendwo ausgewiesen. Es ist ein Tausch ohne Preisschild — und damit kein freier Tausch.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Wie diese Seite es einlöst</p>
+    <h2>Was wir über dich speichern</h2>
+
+    <div class="speicher">
+      <h3>Vollständige Liste — was wir über dich erfassen</h3>
+      <dl>
+        <dt>Tracking-Cookies</dt><dd class="no">keine</dd>
+        <dt>Werbe-Pixel (Facebook, TikTok, etc.)</dt><dd class="no">keine</dd>
+        <dt>Google Analytics oder ähnlich</dt><dd class="no">keines</dd>
+        <dt>Fingerprinting (Canvas, WebGL, Audio)</dt><dd class="no">keines</dd>
+        <dt>Profil / Account-Pflicht</dt><dd class="no">keine</dd>
+        <dt>Verkauf an Dritte</dt><dd class="no">keiner — niemals</dd>
+        <dt>Weitergabe an Werbenetzwerke</dt><dd class="no">keine</dd>
+        <dt>Server-Logs (IP-Adresse)</dt><dd class="min">technisch unvermeidbar beim Webserver, automatisch nach 14 Tagen gelöscht</dd>
+        <dt>Cookie für Abstimmungen (aladin-crypto)</dt><dd class="min">nur lokal in deinem Browser, kein Server-Speicher, von dir jederzeit löschbar</dd>
+      </dl>
+    </div>
+
+    <div class="card">
+      <p>
+        Du kannst es selbst prüfen. Quelltext anzeigen (<code style="font-family:var(--mono);background:var(--yellow-soft);padding:2px 6px;border-radius:4px;font-size:13px">Strg+U</code>) zeigt, dass diese Seite kein einziges externes Skript lädt. Netzwerk-Werkzeuge (<code style="font-family:var(--mono);background:var(--yellow-soft);padding:2px 6px;border-radius:4px;font-size:13px">F12 → Netzwerk</code>) bestätigen: alle Anfragen gehen an aladin-matrix.com, keine an Google, Facebook, Cloudflare-Analytics, Hotjar, Matomo oder ähnliche. Genau wie unter <a href="realitaet.html">Säule 2</a> versprochen: prüfbar, nicht behauptet.
+      </p>
+    </div>
+  </section>
+
+  <div class="versprechen">
+    <h3>Unser Versprechen unter dieser Säule</h3>
+    <ul>
+      <li>Wir verkaufen deine Daten nicht. Wir geben sie nicht weiter. Wir handeln nicht mit ihnen.</li>
+      <li>Wir sammeln nicht, was wir nicht brauchen. Wir brauchen sehr wenig.</li>
+      <li>Wir nutzen keine Sprache, die Ausbeutung verharmlost.</li>
+    </ul>
+  </div>
+
+  <a href="../index.html#bausteine" class="back">← zurück zur Doktrin</a>
+
+  <div class="foot">
+    <div>
+      Säule 04 von 05 · Aladin-&amp;-Clara-Wertesystem<br/>
+      <small>Quellen: Zuboff „The Age of Surveillance Capitalism" (PublicAffairs, 2019) · Marx „Das Kapital" Band I (Verlag Otto Meissner, Hamburg, 11.09.1867, 784 S.) · Andrew Lewis MetaFilter-Kommentar (26.08.2010, popularisiert von Tim O'Reilly), Vorläufer Richard Serra/Carlota Fay Schoolman „Television Delivers People" (1973). Vollständige Verifikation: <a href="../VERIFIKATION.md">VERIFIKATION.md</a>.</small>
+    </div>
+    <div>
+      <a href="../en/pillars/no-exploitation.html">English</a>
+      <a href="../index.html">aladin-matrix</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

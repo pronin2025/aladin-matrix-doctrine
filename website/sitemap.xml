@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://aladin-matrix.com/</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/"/>
+  </url>
+  <url>
+    <loc>https://aladin-matrix.com/en/</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/"/>
+  </url>
+
+  <url>
+    <loc>https://aladin-matrix.com/saeulen/verbinden.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/verbinden.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/connecting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/verbinden.html"/>
+  </url>
+  <url>
+    <loc>https://aladin-matrix.com/en/pillars/connecting.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/verbinden.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/connecting.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/verbinden.html"/>
+  </url>
+
+  <url>
+    <loc>https://aladin-matrix.com/saeulen/realitaet.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/realitaet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/reality.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/realitaet.html"/>
+  </url>
+  <url>
+    <loc>https://aladin-matrix.com/en/pillars/reality.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/realitaet.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/reality.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/realitaet.html"/>
+  </url>
+
+  <url>
+    <loc>https://aladin-matrix.com/saeulen/demokratie.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/demokratie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/democracy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/demokratie.html"/>
+  </url>
+  <url>
+    <loc>https://aladin-matrix.com/en/pillars/democracy.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/demokratie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/democracy.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/demokratie.html"/>
+  </url>
+
+  <url>
+    <loc>https://aladin-matrix.com/saeulen/keine-ausbeutung.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/keine-ausbeutung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/no-exploitation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/keine-ausbeutung.html"/>
+  </url>
+  <url>
+    <loc>https://aladin-matrix.com/en/pillars/no-exploitation.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/keine-ausbeutung.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/no-exploitation.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/keine-ausbeutung.html"/>
+  </url>
+
+  <url>
+    <loc>https://aladin-matrix.com/saeulen/leben-statt-ueberleben.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/leben-statt-ueberleben.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/living-not-surviving.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/leben-statt-ueberleben.html"/>
+  </url>
+  <url>
+    <loc>https://aladin-matrix.com/en/pillars/living-not-surviving.html</loc>
+    <lastmod>2026-05-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/leben-statt-ueberleben.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/living-not-surviving.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/leben-statt-ueberleben.html"/>
+  </url>
+</urlset>

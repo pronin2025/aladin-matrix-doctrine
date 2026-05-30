@@ -1,0 +1,22 @@
+# robots.txt for aladin-matrix.com -- 2026-05-28
+
+# All crawlers may access everything except uploads
+User-agent: *
+Allow: /
+Disallow: /uploads/
+
+# Yandex: Clean-param prevents duplicate content from tracking params
+User-agent: Yandex
+Allow: /
+Disallow: /uploads/
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&fbclid&gclid&yclid&ref
+
+# Slow down aggressive SEO crawlers (politeness, optional)
+User-agent: SemrushBot
+Crawl-delay: 10
+
+User-agent: AhrefsBot
+Crawl-delay: 10
+
+# Sitemap: 49 URLs across 7 languages with hreflang
+Sitemap: https://aladin-matrix.com/sitemap.xml

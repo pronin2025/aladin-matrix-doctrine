@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<link rel="icon" type="image/png" sizes="32x32" href="../assets/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="../assets/favicon-16.png" />
+<link rel="icon" href="../assets/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+<title>Realität — Säule 2 der Aladin-&-Clara-Doktrin · aladin-matrix</title>
+<meta name="description" content="Echt ist, was du prüfen kannst. Säule 2 der Doktrin: warum Open Source und reproduzierbare Builds keine Nerd-Spielerei sind, sondern Bedingung für Vertrauen — und warum NOPE (in Vorbereitung) als verschlüsselter Chat genau auf diesem Prinzip aufbaut." />
+<meta name="keywords" content="Realität, Authentizität, Open Source, Reproducible Builds, NCC Group Audit, Open Technology Fund, NOPE-Chat, Matrix-Verschlüsselung, Linus Law, Aladin-Doktrin" />
+<link rel="canonical" href="https://aladin-matrix.com/saeulen/realitaet.html" />
+<link rel="alternate" hreflang="de" href="https://aladin-matrix.com/saeulen/realitaet.html" />
+<link rel="alternate" hreflang="en" href="https://aladin-matrix.com/en/pillars/reality.html" />
+<link rel="alternate" hreflang="x-default" href="https://aladin-matrix.com/saeulen/realitaet.html" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="theme-color" content="#001E5C" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="aladin-matrix" />
+<meta property="og:locale" content="de_DE" />
+<meta property="og:locale:alternate" content="en_US" />
+<meta property="og:title" content="Realität — Säule 2 der Aladin-&-Clara-Doktrin" />
+<meta property="og:description" content="Echt ist, was du prüfen kannst. Code statt Marketing. Plus: NOPE als verschlüsselter Chat in Vorbereitung." />
+<meta property="og:url" content="https://aladin-matrix.com/saeulen/realitaet.html" />
+<meta property="og:image" content="https://aladin-matrix.com/assets/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<link rel="stylesheet" href="../assets/fonts.css">
+<style>
+:root{
+  --blue:#003BB3;--blue-deep:#002E8A;--blue-ink:#001E5C;
+  --yellow:#FDD200;--yellow-2:#E8C100;--yellow-soft:#FFF4B8;
+  --bg:#F6F4EC;--panel:#FFFFFF;
+  --border:rgba(0,59,179,.18);--border-soft:rgba(0,59,179,.10);
+  --fg:#001E5C;--muted:#4B5B8A;--dim:#7C89AE;
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"Inter",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+  --r-sm:8px;--r-md:12px;--r-lg:18px;--r-xl:26px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(900px 500px at 85% -5%,rgba(253,210,0,.20),transparent 60%),
+    radial-gradient(800px 500px at -10% 40%,rgba(0,59,179,.08),transparent 60%),
+    var(--bg);
+  color:var(--fg);font-family:var(--sans);font-size:16px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;min-height:100vh;
+}
+.wrap{max-width:880px;margin:0 auto;padding:0 32px}
+@media (max-width:720px){.wrap{padding:0 20px}}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:28px 0;flex-wrap:wrap;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+.brand-mark{width:44px;height:44px;background:url('../assets/ald-logo.jpg') center/contain no-repeat;border-radius:8px}
+.brand-name{font-weight:800;letter-spacing:.1em;font-size:15px;color:var(--blue)}
+.brand-sub{font-size:10px;letter-spacing:.3em;color:var(--blue);opacity:.7;margin-top:2px}
+.nav-links{display:flex;gap:22px;flex-wrap:wrap}
+.nav-links a{color:var(--fg);text-decoration:none;font-size:14px;font-weight:500;opacity:.88}
+.nav-links a:hover{color:var(--blue);opacity:1}
+.verben{
+  background:linear-gradient(135deg,var(--blue-ink),var(--blue-deep));
+  color:#fff;border-radius:var(--r-xl);
+  padding:22px 30px;margin:8px 0 24px;
+  display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;
+  position:relative;overflow:hidden;
+  box-shadow:0 24px 60px -24px rgba(0,30,92,.55);
+}
+.verben::before{content:"";position:absolute;inset:0;background:radial-gradient(560px 320px at 110% -10%,rgba(253,210,0,.22),transparent 55%);pointer-events:none}
+.verb{position:relative;z-index:1}
+.verb b{display:block;font-family:var(--serif);font-size:20px;color:var(--yellow);margin-bottom:2px;font-weight:700}
+.verb span{font-size:13px;color:rgba(255,255,255,.85);line-height:1.4}
+@media (max-width:720px){.verben{grid-template-columns:1fr;padding:20px 22px;gap:14px}}
+.breadcrumb{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin:24px 0 10px;display:flex;gap:10px;align-items:center}
+.breadcrumb a{color:var(--blue);text-decoration:none;opacity:.75}
+.breadcrumb a:hover{opacity:1}
+.breadcrumb span{opacity:.5}
+.hero{margin:14px 0 36px}
+.pillar-num{font-family:var(--mono);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 12px;font-weight:600}
+h1{font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,54px);line-height:1.08;letter-spacing:-.01em;margin:0 0 18px;color:var(--blue-ink)}
+h1 em{font-style:normal;color:var(--blue);position:relative;display:inline-block}
+h1 em::before{content:"";position:absolute;left:-4px;right:-4px;bottom:6px;height:16px;background:var(--yellow);z-index:-1;border-radius:3px}
+.lead{font-size:20px;line-height:1.5;color:var(--blue-ink);max-width:720px;margin:0 0 20px;font-weight:500}
+.section{margin:38px 0}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin:0 0 10px}
+h2{font-family:var(--serif);font-size:clamp(24px,3.2vw,34px);font-weight:600;color:var(--blue-ink);margin:0 0 14px;letter-spacing:-.01em;line-height:1.2}
+h3{font-family:var(--serif);font-size:20px;color:var(--blue-ink);font-weight:600;margin:18px 0 8px}
+p{margin:0 0 14px;color:var(--fg);max-width:720px}
+strong{color:var(--blue-ink);font-weight:600}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--r-lg);padding:26px 30px;margin:0 0 18px;box-shadow:0 4px 20px -12px rgba(0,59,179,.18)}
+.card-ink{background:linear-gradient(160deg,var(--blue-deep),var(--blue-ink));color:#fff;border-color:transparent}
+.card-ink p,.card-ink h2,.card-ink h3{color:#fff}
+.card-ink .em-y{color:var(--yellow)}
+.grundsatz{background:var(--yellow-soft);border:2px solid var(--yellow-2);border-radius:var(--r-lg);padding:26px 32px;margin:24px 0;text-align:center}
+.grundsatz p{font-family:var(--serif);font-size:clamp(22px,3vw,30px);line-height:1.25;color:var(--blue-ink);margin:0;font-weight:600;font-style:italic;max-width:none}
+.anker{background:var(--panel);border-left:4px solid var(--blue);border-radius:var(--r-md);padding:22px 26px;margin:18px 0}
+.anker .src{font-family:var(--mono);font-size:12px;color:var(--blue);letter-spacing:.06em;margin-bottom:6px;font-weight:600}
+.anker h3{margin-top:0;font-size:19px}
+.anker p{margin-bottom:0;font-size:15px}
+.versprechen{background:linear-gradient(160deg,var(--blue-deep),var(--blue-ink));color:#fff;border-radius:var(--r-lg);padding:24px 30px;margin:28px 0}
+.versprechen h3{color:var(--yellow);margin:0 0 14px;font-size:18px;font-family:var(--mono);letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.versprechen ul{margin:0;padding:0;list-style:none}
+.versprechen li{padding:8px 0;font-size:16px;line-height:1.5;border-bottom:1px solid rgba(253,210,0,.18)}
+.versprechen li:last-child{border-bottom:none}
+.versprechen li::before{content:"·   ";color:var(--yellow);font-weight:800}
+.nope{background:linear-gradient(160deg,#0A0F1F,#11172E);color:#fff;border-radius:var(--r-lg);padding:30px 32px;margin:28px 0;border:1px solid rgba(253,210,0,.28);position:relative;overflow:hidden}
+.nope::before{content:"";position:absolute;inset:0;background:radial-gradient(500px 280px at 100% -10%,rgba(253,210,0,.10),transparent 60%);pointer-events:none}
+.nope-tag{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#0A0F1F;background:var(--yellow);padding:4px 12px;border-radius:20px;font-weight:700;margin-bottom:14px;position:relative;z-index:1}
+.nope h3{color:var(--yellow);margin:0 0 12px;font-family:var(--serif);font-size:26px;position:relative;z-index:1}
+.nope p{color:rgba(255,255,255,.92);font-size:15.5px;line-height:1.6;max-width:none;position:relative;z-index:1}
+.nope .status-row{display:grid;grid-template-columns:auto 1fr;gap:8px 16px;margin-top:16px;padding-top:16px;border-top:1px solid rgba(253,210,0,.22);font-size:14px;position:relative;z-index:1}
+.nope .status-row dt{color:var(--yellow);font-family:var(--mono);font-size:12px;letter-spacing:.08em;font-weight:600;margin:0}
+.nope .status-row dd{color:rgba(255,255,255,.88);margin:0;font-size:14px}
+.back{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border-radius:10px;background:transparent;color:var(--blue);border:1.5px solid var(--blue);text-decoration:none;font-weight:600;font-size:14px;margin-top:22px;transition:all .2s}
+.back:hover{background:var(--blue);color:#fff}
+.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:28px 0 36px;margin-top:40px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.foot a{color:var(--muted);text-decoration:none;margin-left:18px}
+.foot a:hover{color:var(--blue)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Realität — Säule 2 der Aladin-&-Clara-Doktrin","inLanguage":"de","author":{"@type":"Organization","name":"Aladin & Clara"},"publisher":{"@type":"Organization","name":"Aladin & Clara"},"url":"https://aladin-matrix.com/saeulen/realitaet.html","mainEntityOfPage":"https://aladin-matrix.com/saeulen/realitaet.html"}
+</script>
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="nav">
+    <a href="../index.html" class="brand">
+      <div class="brand-mark"></div>
+      <div>
+        <div class="brand-name">aladin-matrix</div>
+        <div class="brand-sub">∆KERN-ZERO</div>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="../index.html">Doktrin</a>
+      <a href="verbinden.html">Verbinden</a>
+      <a href="realitaet.html" style="color:var(--blue);font-weight:700">Realität</a>
+      <a href="demokratie.html">Demokratie</a>
+      <a href="keine-ausbeutung.html">Keine Ausbeutung</a>
+      <a href="leben-statt-ueberleben.html">Leben</a>
+      <a href="../en/pillars/reality.html" hreflang="en" lang="en" style="opacity:.7">EN</a>
+    </div>
+  </nav>
+
+  <section class="verben" aria-label="Drei Verben">
+    <div class="verb"><b>Begleiten</b><span>nicht ersetzen</span></div>
+    <div class="verb"><b>Spiegeln</b><span>nicht urteilen</span></div>
+    <div class="verb"><b>Stützen</b><span>nicht lenken</span></div>
+  </section>
+
+  <div class="breadcrumb">
+    <a href="../index.html">aladin-matrix</a>
+    <span>›</span>
+    <span>Säule 02 · Realität</span>
+  </div>
+
+  <section class="hero">
+    <p class="pillar-num">Säule 02 · Wertesystem</p>
+    <h1>Marketing kann man <em>behaupten</em>. Code kann man prüfen.</h1>
+    <p class="lead">
+      Authentizität ist kein Gefühl, kein Schriftzug, kein „We care"-Banner. Authentizität ist eine prüfbare Eigenschaft: Quelltext lesbar, Server-Verhalten messbar, Versprechen einlösbar. Wenn etwas davon nicht stimmt, ist alles andere Marketing.
+    </p>
+  </section>
+
+  <div class="grundsatz">
+    <p>„Echt ist, was du prüfen kannst."</p>
+  </div>
+
+  <section class="section">
+    <p class="eyebrow">Warum diese Säule existiert</p>
+    <h2>Die Inflation der Versprechen</h2>
+    <div class="card">
+      <p>
+        „End-to-end-verschlüsselt." „Wir verkaufen keine Daten." „Privatsphäre ist uns wichtig." — Sätze, die heute auf der Startseite jedes Tech-Unternehmens stehen, auch derer, die genau das Gegenteil tun. Das Problem ist nicht die Lüge im Einzelfall. Das Problem ist die Beweis-Asymmetrie: das Unternehmen behauptet, der Nutzer kann es nicht prüfen.
+      </p>
+      <p>
+        Die einzige saubere Antwort darauf ist <strong>Code, der gelesen werden kann</strong>. Wer offenen Quelltext veröffentlicht, wer reproduzierbare Builds liefert, wer unabhängige Audits zulässt — der hat die Beweis-Asymmetrie aufgehoben. Wer es nicht tut, redet.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Was die Technik dazu sagt</p>
+    <h2>Drei Belege</h2>
+
+    <div class="anker">
+      <div class="src">Eric S. Raymond · „The Cathedral and the Bazaar" · Essay 1997 (Linux Kongress Würzburg) / Buch 1999 (O'Reilly)</div>
+      <h3>Linus's Law — „Given enough eyeballs, all bugs are shallow"</h3>
+      <p>
+        Raymonds Beobachtung am Linux-Kernel: ein offen einsehbarer Quelltext findet Fehler schneller als ein geschlossener, weil viele unabhängige Augen ihn lesen. Das ist nicht Ideologie, das ist ein wissenschaftlich nachgewiesener Effekt — und der Grund, warum sicherheits­kritische Systeme (Linux-Kernel, OpenSSH, Signal-Protokoll, Matrix-Olm/Megolm) heute fast ausnahmslos open source sind. Verschlossener Code, der sich „sicher" nennt, ist eine Glaubensaussage. Offener Code ist eine prüfbare.
+      </p>
+    </div>
+
+    <div class="anker">
+      <div class="src">Reproducible Builds Project · seit 2013 (Debian/Bitcoin)</div>
+      <h3>Reproducible Builds — der Beweis, dass die App das ist, was der Quelltext sagt</h3>
+      <p>
+        Offener Quelltext allein reicht nicht. Du musst auch wissen, dass die App, die du installierst, wirklich aus diesem Quelltext gebaut wurde — und nicht aus einer veränderten Version. „Reproducible Builds" lösen das: zwei unabhängige Personen bauen aus demselben Quelltext, das Ergebnis ist bit-identisch. Debian, Bitcoin Core, F-Droid und Tor arbeiten konsequent in diese Richtung. Das ist die technische Form von Beweis-Asymmetrie aufheben.
+      </p>
+    </div>
+
+    <div class="anker">
+      <div class="src">NCC Group Cryptography Services · „Matrix Olm Cryptographic Review" · November 2016 (gefördert vom Open Technology Fund)</div>
+      <h3>Unabhängige Sicherheits-Audits</h3>
+      <p>
+        NCC Group (UK) gehört zu den international renommiertesten Sicherheits-Audit-Firmen — sie haben unter anderem Signal, Tor und OpenSSL geprüft. Im September/Oktober 2016 untersuchten zwei NCC-Group-Consultants über 15 Person-Tage die Olm- und Megolm-Verschlüsselung von Matrix; der finanzielle Träger war der <a href="https://www.opentech.fund/security-safety-audits/olm/" rel="noopener">Open Technology Fund</a>. Der vollständige <a href="https://www.nccgroup.com/research-blog/public-report-matrix-olm-cryptographic-review/" rel="noopener">Bericht ist öffentlich</a>. Das ist nicht „wir sind sicher" — das ist „unabhängige Dritte haben hingeschaut, hier ist das Ergebnis". Genau diesen Modus übernehmen wir.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Wie wir das hier einlösen</p>
+    <h2>Was du jetzt prüfen kannst</h2>
+    <div class="card">
+      <p>
+        Diese Seite läuft auf statischen HTML-Dateien — kein JavaScript-Tracking, keine Analytics-Pixel, keine versteckten Aufrufe an Dritte. Du kannst es selbst sehen: Quelltext anzeigen (<code style="font-family:var(--mono);background:var(--yellow-soft);padding:2px 6px;border-radius:4px;font-size:13px">Strg+U</code>) oder die Netzwerk-Aufrufe in den Entwicklerwerkzeugen (<code style="font-family:var(--mono);background:var(--yellow-soft);padding:2px 6px;border-radius:4px;font-size:13px">F12 → Netzwerk</code>) ansehen.
+      </p>
+      <p>
+        Das parallel laufende <a href="https://aladin-crypto.com/wie-es-funktioniert.html">ALD-Protokoll</a> hat 16/16 Tests grün, eine signierte Genesis-Manifest-Hash-Kette und ist als Python-Referenz-Implementierung öffentlich. Das ist nicht „wir versprechen". Das ist „du kannst nachrechnen".
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <p class="eyebrow">Was als nächstes entsteht</p>
+    <h2>NOPE — verschlüsselte Kommunikation, die dem Prinzip folgt</h2>
+
+    <div class="nope">
+      <span class="nope-tag">In Vorbereitung · Phase 0</span>
+      <h3>NOPE — der Chat, der Nein sagt</h3>
+      <p>
+        NOPE wird ein Matrix-basierter, vollständig verschlüsselter, kostenloser, dezentraler Chat-Dienst. Selbst gehostet, offen prüfbar, ohne Profil-Pflicht. Der Name ist Programm: NOPE sagt „nein" zu allem, was anderswo Standard ist — kein Tracking, keine Werbung, kein Verkauf von Aufmerksamkeit, kein algorithmisches Feed, keine Read-Receipts-Pflicht, kein „X tippt"-Druck.
+      </p>
+      <p>
+        NOPE wird eine eigene Marke, eine eigene Domain und ein eigener Auftritt. Der Aufbau folgt exakt den Prinzipien dieser Säule: offener Quelltext, reproduzierbare Builds, unabhängiges Audit vor Live-Stellung. Wir versprechen nichts, was wir nicht öffentlich belegen können.
+      </p>
+      <dl class="status-row">
+        <dt>Status</dt><dd>Phase 0 — Konzept &amp; Marken-Anmeldung in Vorbereitung</dd>
+        <dt>Protokoll</dt><dd>Matrix (Synapse oder Conduit als Server-Software)</dd>
+        <dt>Client</dt><dd>Element-Web als Standard, Quelltext öffentlich</dd>
+        <dt>Kosten</dt><dd>kostenlos, nicht-kommerziell, gemeinschafts-getragen</dd>
+        <dt>Tracking</dt><dd>keines — keine Profile, keine Werbung, keine Daten-Weitergabe</dd>
+        <dt>Live</dt><dd>nach erfolgreicher Marken-Anmeldung &amp; Server-Audit</dd>
+      </dl>
+    </div>
+  </section>
+
+  <div class="versprechen">
+    <h3>Unser Versprechen unter dieser Säule</h3>
+    <ul>
+      <li>Kein Versprechen ohne prüfbare Grundlage.</li>
+      <li>Kein Code in der Black Box, wo Vertrauen behauptet wird.</li>
+      <li>Kein „in Vorbereitung", das nicht ehrlich als solches markiert ist.</li>
+    </ul>
+  </div>
+
+  <a href="../index.html#bausteine" class="back">← zurück zur Doktrin</a>
+
+  <div class="foot">
+    <div>
+      Säule 02 von 05 · Aladin-&amp;-Clara-Wertesystem<br/>
+      <small>Quellen: Raymond „The Cathedral and the Bazaar" (Essay 1997 / Buch 1999) · Reproducible Builds Project (Bitcoin Gitian 2011, Debian-Initiative ab DebConf13 Juli 2013) · NCC Group „Matrix Olm Cryptographic Review" (November 2016, Open Technology Fund). Vollständige Verifikation: <a href="../VERIFIKATION.md">VERIFIKATION.md</a>.</small>
+    </div>
+    <div>
+      <a href="../en/pillars/reality.html">English</a>
+      <a href="../index.html">aladin-matrix</a>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
